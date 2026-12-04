@@ -748,3 +748,45 @@ h2 em, h1 em { color: var(--acento); }
 }
 .nunca { position: relative; max-width: 860px; margin-top: 18px; }
 .seccion--palma .sobretitulo::before { background: var(--panela); }
+
+/* ---------- Logo oficial (4-dic-2026) ----------
+   El wordmark VEREDA con la línea de montaña entre la D y la A reemplaza al colibrí como logo.
+   Es una máscara (assets/brand/vereda-logo.png): toma el color del texto de donde esté. Blanco Roto
+   sobre la portada y en el footer, Verde Palma en el header claro, como pide el manual de marca. */
+.marca__logo, .pie__logo, .bolsa__marca, .capa-intro .intro__marca {
+  display: block; flex: none; aspect-ratio: 939 / 178;
+  background-color: currentColor;
+  -webkit-mask: url(../assets/brand/vereda-logo.png) center / contain no-repeat;
+  mask: url(../assets/brand/vereda-logo.png) center / contain no-repeat;
+}
+:root { --logo-cabecera: var(--palma); }
+[data-tema="cafe"] { --logo-cabecera: currentColor; }
+.marca { gap: 0; }
+.marca__logo { width: 142px; transition: opacity var(--t-micro); }
+.cabecera:not(.cabecera--transparente) .marca__logo { background-color: var(--logo-cabecera); }
+.marca:hover .marca__logo { opacity: .82; }
+@media (max-width: 379px) { .marca__logo { width: 124px; } }
+@media (min-width: 1024px) { .marca__logo { width: 150px; } }
+@media (min-width: 1280px) { .marca__logo { width: 168px; } }
+
+.pie__logo { width: clamp(220px, 150px + 16vw, 330px); transition: opacity var(--t-micro); }
+.pie__marca:hover .pie__logo { opacity: .85; }
+
+.bolsa__marca { width: 86%; font-size: 0; letter-spacing: 0; margin-right: 0; }
+
+/* Intro del inicio: el logo se descubre de izquierda a derecha, como quien recorre la vereda.
+   Misma cuenta de tiempo de antes, para que el colibrí entre cuando la capa se abre. */
+.capa-intro .intro__marca {
+  width: clamp(230px, 120px + 26vw, 420px);
+  font-size: 0; letter-spacing: 0; margin: 0;
+  color: var(--blanco-roto);
+}
+.intro .capa-intro .intro__marca { animation: intro-logo 760ms var(--ease-out) 460ms forwards; }
+@keyframes intro-logo {
+  from { opacity: 0; clip-path: inset(0 100% 0 0); filter: blur(5px); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); filter: blur(0); }
+}
+
+@media (forced-colors: active) {
+  .marca__logo, .pie__logo, .bolsa__marca, .capa-intro .intro__marca { forced-color-adjust: none; background-color: CanvasText; }
+}

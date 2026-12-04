@@ -11,7 +11,7 @@
 
 // El número de CACHE sube con cada diseño nuevo (igual que el ?v= de index.html):
 // al activarse, este archivo borra lo guardado con el número anterior.
-const CACHE = 'carta-v12'; // v12: VEREDA (colores, letra y nombre)
+const CACHE = 'carta-v13'; // v13: el logo oficial de VEREDA en la portada, la barra y la pestaña
 const FOTOS = 'carta-fotos-v7'; // v7: hamburguesa de costilla con papas (25-nov), mismo nombre de archivo
 const TOPE_FOTOS = 160; // cabe lo que alguien alcanza a mirar en una visita
 
@@ -20,11 +20,12 @@ const TOPE_FOTOS = 160; // cabe lo que alguien alcanza a mirar en una visita
 const BASE = [
   './',
   'index.html',
-  'assets/css/carta.css?v=8',
+  'assets/css/carta.css?v=9',
   'assets/js/carta.js?v=4',
   'data/menu.json',
   'assets/img/espacio.webp',
-  'assets/img/colibri.png',
+  'assets/img/vereda-logo-claro.png',
+  'assets/img/vereda-icono.png',
   'assets/img/cursor-cacao.svg'
 ];
 

@@ -120,7 +120,7 @@ input:not([type="checkbox"], [type="radio"], [type="range"], [type="button"], [t
 
 /* ---------- Portada ---------- */
 
-/* Como la tapa de una carta: el colibrí, el nombre y la frase al centro. El
+/* Como la tapa de una carta: el logo y la frase al centro. El
    alto es fijo, no en vh: en un menú lo primero tiene que ser la comida. */
 .hero {
   position: relative;
@@ -165,13 +165,6 @@ input:not([type="checkbox"], [type="radio"], [type="range"], [type="button"], [t
 }
 .hero .btn-min:hover { background: rgb(var(--claro-rgb) / .18); }
 
-/* El colibrí de la marca, en medallón con doble filete champán. */
-.hero__colibri {
-  width: 64px; height: 64px; border-radius: 50%; display: block;
-  margin: 18px 0 14px;
-  box-shadow: 0 0 0 1px rgb(var(--resalte-rgb) / .95), 0 0 0 5px rgb(var(--texto-rgb) / .3), 0 0 0 6px rgb(var(--resalte-rgb) / .55);
-}
-@media (min-width: 720px) { .hero__colibri { width: 76px; height: 76px; } }
 
 .hero__lugar {
   margin: 0 0 8px; font-size: 11px; font-weight: 700;
@@ -213,7 +206,7 @@ input:not([type="checkbox"], [type="radio"], [type="range"], [type="button"], [t
   display: flex; align-items: center; gap: 10px;
 }
 
-/* El colibrí de la marca a la izquierda del buscador: sigue a la vista con la barra
+/* La V del logo a la izquierda del buscador: sigue a la vista con la barra
    y lleva de vuelta al principio de la carta. */
 .barra__logo {
   flex: none; width: var(--tap); height: var(--tap); padding: 0;
@@ -780,3 +773,9 @@ dialog::backdrop { background: rgb(var(--texto-rgb) / .55); backdrop-filter: blu
 .vacio { font-size: 19px; }
 .ficha__titulo { font-size: 20px; }
 .modal__nombre { font-size: 30px; }
+
+/* ---------- VEREDA: el logo oficial (4-dic-2026) ----------
+   En la portada va el wordmark en Blanco Roto (sobre Verde Palma o foto, como pide el manual). */
+.hero__nombre { line-height: 0; letter-spacing: 0; margin: 4px 0 0; }
+.hero__logo { display: block; width: min(300px, 78vw); height: auto; margin: 0 auto; }
+@media (min-width: 720px) { .hero__logo { width: 400px; } }
