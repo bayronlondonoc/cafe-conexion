@@ -1,6 +1,10 @@
-/* Café Conexión — carta digital
+/* VEREDA — carta digital
 
-   Neutros de lujo (pedido de Bayron, 2-oct-2026): fondo taupe, cada capítulo
+   VEREDA (4-dic-2026): la misma estructura de neutros de lujo con los colores del manual de
+   marca: portada, barra y pie en Verde Palma; marcos en Arena con filete Café Tierra; letra
+   Tinta Cálida; precios en Café Tierra y detalles en Panela. Letra: Cormorant Garamond y Jost.
+
+   Antes (2-oct-2026): neutros de lujo (pedido de Bayron, 2-oct-2026): fondo taupe, cada capítulo
    en un marco color hueso con filete bronce, la portada y la barra en moca,
    letra espresso y los precios en bronce. Antes se probaron el negro con
    dorado (30-sep, no le cuadró) y los verdes de la marca (1-oct).
@@ -16,43 +20,45 @@
 :root {
   color-scheme: light;
 
-  /* Paleta: neutros de lujo */
-  --marfil:        #F5F0E8; /* detalle del plato, buscador, letra sobre moca */
-  --hueso:         #EDE6DA; /* adentro de cada marco */
-  --arena:         #DED4C4; /* fotos que todavía no cargan */
-  --taupe:         #B6A898; /* fondo entre capítulos */
-  --moca:          #6B5D50; /* portada, barra y pie */
-  --espresso:      #2E2925; /* letra */
-  --taupe-oscuro:  #6E645A; /* descripciones: 4,7:1 sobre hueso */
-  --bronce:        #7D5E36; /* precios y números: 4,8:1 sobre hueso */
-  --champan:       #D8C4A0; /* capítulo activo y adornos sobre moca */
-  --oliva:         #5F6650; /* vegano, vegetariano, sin gluten: 4,8:1 */
-  --oxido:         #8A4B32; /* picante: 5,4:1 */
+  /* Paleta: VEREDA (manual de marca). Lo que no es color del manual está marcado «derivado». */
+  --blanco-roto:   #FAF7F1; /* detalle del plato, buscador, letra sobre Palma: 9:1 */
+  --arena:         #EFE7DA; /* adentro de cada marco */
+  --arena-honda:   #E3D8C5; /* derivado: fotos que todavía no cargan */
+  --arena-tostada: #D2C4AC; /* derivado: fondo entre capítulos */
+  --palma:         #2E4B3A; /* portada, barra y pie */
+  --tinta:         #1F1D1A; /* letra: 13,7:1 sobre Arena */
+  --gris-calido:   #605B50; /* derivado: descripciones, 5,5:1 sobre Arena */
+  --tierra:        #6B4A35; /* precios y números: 6,4:1 sobre Arena */
+  --panela-clara:  #E3B27F; /* derivado de Panela: letra chica sobre Palma (5:1); con Tinta encima, 8,8:1 */
+  --cafetal:       #4A6B4F; /* vegano, vegetariano, sin gluten (Colección Sevilla) */
+  --cereza:        #A6423A; /* picante (Colección Sevilla) */
 
   /* Por función */
-  --fondo:        var(--taupe);
-  --panel:        var(--hueso);
-  --panel-claro:  var(--marfil);
-  --hundido:      var(--arena);
-  --barra:        var(--moca);
-  --texto:        var(--espresso);
-  --texto-2:      var(--taupe-oscuro);
-  --acento:       var(--bronce);
-  --resalte:      var(--champan);
-  --sobre-barra:  var(--marfil);
+  --fondo:        var(--arena-tostada);
+  --panel:        var(--arena);
+  --panel-claro:  var(--blanco-roto);
+  --hundido:      var(--arena-honda);
+  --barra:        var(--palma);
+  --texto:        var(--tinta);
+  --texto-2:      var(--gris-calido);
+  --acento:       var(--tierra);
+  --resalte:      var(--panela-clara);
+  --sobre-barra:  var(--blanco-roto);
+  --oliva:        var(--cafetal);
+  --oxido:        var(--cereza);
 
-  --texto-rgb:   46 41 37;
-  --acento-rgb:  125 94 54;
-  --claro-rgb:   245 240 232;
-  --barra-rgb:   107 93 80;
-  --resalte-rgb: 216 196 160;
+  --texto-rgb:   31 29 26;
+  --acento-rgb:  107 74 53;
+  --claro-rgb:   250 247 241;
+  --barra-rgb:   46 75 58;
+  --resalte-rgb: 227 178 127;
 
   --r-sm: 12px;
   --r-md: 16px;
   --r-lg: 20px;
 
-  --display: 'Lora', Georgia, 'Times New Roman', serif;
-  --body: 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --display: 'Cormorant Garamond', 'Cormorant', Georgia, 'Times New Roman', serif;
+  --body: 'Jost', 'Futura', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   --tap: 44px;
   --gutter: 16px;
@@ -227,7 +233,7 @@ input:not([type="checkbox"], [type="radio"], [type="range"], [type="button"], [t
   width: 100%; min-height: var(--tap);
   padding: 10px 14px 10px 42px;
   border: 1px solid transparent; border-radius: 999px;
-  background: var(--panel-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B5D50' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='m16 16 4.5 4.5'/%3E%3C/svg%3E") no-repeat 15px 50% / 17px;
+  background: var(--panel-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B4A35' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6.5'/%3E%3Cpath d='m16 16 4.5 4.5'/%3E%3C/svg%3E") no-repeat 15px 50% / 17px;
   color: var(--texto);
   -webkit-appearance: none; appearance: none;
   transition: box-shadow .18s ease;
@@ -757,3 +763,20 @@ dialog::backdrop { background: rgb(var(--texto-rgb) / .55); backdrop-filter: blu
 
 /* La hoja de símbolos no se ve: solo guarda los dibujos que llaman las marcas. */
 .simbolos { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* ---------- VEREDA: ajustes de letra ----------
+   Cormorant Garamond tiene la x más baja que Lora: la letra display chica sube un poco para
+   leerse igual en el celular. El nombre va en mayúsculas espaciadas, como el logotipo. */
+.hero__nombre { font-weight: 500; letter-spacing: .2em; margin-right: -.2em; }
+.hero__tag { font-size: 18px; }
+.seccion__titulo { letter-spacing: .09em; }
+.seccion__nota { font-size: 17px; }
+.plato__inicial { font-size: 27px; }
+.plato__casa { font-size: 16px; }
+.tarjeta__casa { font-size: 15.5px; }
+.tarjeta__placeholder { font-size: 16.5px; }
+.precio { font-size: 19px; }
+@media (max-width: 359px) { .plato .precio { font-size: 17px; } }
+.vacio { font-size: 19px; }
+.ficha__titulo { font-size: 20px; }
+.modal__nombre { font-size: 30px; }

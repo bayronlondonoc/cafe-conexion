@@ -1,11 +1,11 @@
-/* Café Conexión · datos del negocio
+/* VEREDA · datos del negocio
    Todo lo que la web dice del negocio sale de este archivo: el HTML no los repite.
    null = dato pendiente. En modo preview se ve marcado como PENDIENTE; en producción no aparece.
    Cómo llenar cada campo: README.md. Lo que falta: PENDIENTES.md. */
 
 window.CC_SITE = {
   "negocio": {
-    "nombre": "Café Conexión",
+    "nombre": "VEREDA",
     "direccion": "Cl. 49 #78A-21",
     "zona": "Sector Estadio, Medellín",
     "zona_seo": "La Floresta, Laureles – Estadio, Medellín, Antioquia",
@@ -21,15 +21,17 @@ window.CC_SITE = {
 
     "whatsapp": { "numero": "573186545916", "visible": "318 654 5916" },
     "mensajes_whatsapp": {
-      "general": "Hola, Café Conexión. Vi su página web y quiero más información.",
-      "menu": "Hola, Café Conexión. Tengo una pregunta sobre el menú.",
-      "cafe": "Hola, Café Conexión. Tengo una pregunta sobre sus cafés.",
-      "fit": "Hola, Café Conexión. Quiero pedir de la línea Fit.",
+      "general": "Hola, VEREDA. Vi su página web y quiero más información.",
+      "menu": "Hola, VEREDA. Tengo una pregunta sobre el menú.",
+      "cafe": "Hola, VEREDA. Tengo una pregunta sobre sus cafés.",
+      "fit": "Hola, VEREDA. Quiero pedir de la línea Fit.",
       "taller": "{saludo} Vi en {web} el taller «{taller}» del {cuando}. Quiero reservar {cupos}. Mi nombre es {nombre}. {nota}",
       "sesion": "{saludo} Vi en {web} la sesión «{taller}». Quiero agendarla para el {fecha}, {franja}. Mi nombre es {nombre}. {nota}",
-      "taller_propuesta": "Hola, Café Conexión. Quiero proponer un taller en el café.",
-      "reserva": "Hola, Café Conexión. Quiero reservar para {personas} el {fecha} a las {hora}. Mi nombre es {nombre}. {nota}",
-      "contacto": "Hola, Café Conexión. Soy {nombre}. {mensaje}"
+      "taller_propuesta": "Hola, VEREDA. Quiero proponer un taller en el café.",
+      "reserva": "Hola, VEREDA. Quiero reservar para {personas} el {fecha} a las {hora}. Mi nombre es {nombre}. {nota}",
+      "contacto": "Hola, VEREDA. Soy {nombre}. {mensaje}",
+      "colecciones": "Hola, VEREDA. Quiero pedir café de sus colecciones.",
+      "hospitalidad": "Hola, VEREDA. Tengo un hotel, Airbnb o empresa y quiero café de origen para mis huéspedes o para regalar."
     },
 
     "redes": { "instagram": null, "tiktok": null },

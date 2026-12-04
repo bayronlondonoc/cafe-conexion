@@ -1,41 +1,41 @@
-/* Café Conexión · la página del café (cafe.html)
-   OJO: los datos de los dos cafés (origen, finca, variedad, proceso, altura, tueste y notas) son
-   DE EJEMPLO, para diseñar la página. Se reemplazan por los reales antes de lanzar la web
-   (PENDIENTES.md). Con "ejemplo": true, la vista previa los marca como «Datos de ejemplo».
+/* VEREDA · la página del café (cafe.html)
+   Los dos cafés son las dos líneas de la marca: RAÍZ (permanente) y ORIGEN (lotes numerados).
+   Lo confirmado: la finca de don José, cerca de Sevilla (Valle del Cauca), a 1.750 msnm; tostión,
+   molienda y empaque propios. Variedad, proceso, tueste y notas quedan en null hasta tener la ficha
+   del lote real (PENDIENTES.md): en vista previa se marcan PENDIENTE y en producción no aparecen.
+   Nunca se escriben notas o procesos que no correspondan al lote real (manual de marca).
    Las guías de los métodos y las proporciones de las bebidas son generales.
    Los precios salen de data/menu.js. */
 
 window.CC_CAFE = {
   "cafes": [
     {
-      "nombre": "Café de la casa",
+      "nombre": "VEREDA · RAÍZ",
       "uso": "Para el espresso y las bebidas con leche",
-      "ejemplo": true,
-      "origen": "Huila, Colombia",
-      "finca": "Pequeños productores de Pitalito",
-      "variedad": "Caturra y Castillo",
-      "proceso": "Lavado",
-      "altura": "1.650 – 1.800 m s. n. m.",
-      "tueste": "Medio",
-      "tueste_nivel": 3,
-      "notas": ["Chocolate", "Panela", "Naranja"],
-      "perfil": { "acidez": 3, "cuerpo": 4, "dulzor": 4 },
-      "descripcion": "Redondo y dulce. Aguanta la leche sin perderse y en espresso deja un final de chocolate."
+      "origen": "Valle del Cauca · cerca de Sevilla",
+      "finca": "La finca de don José",
+      "variedad": null,
+      "proceso": null,
+      "altura": "1.750 m s. n. m.",
+      "tueste": null,
+      "tueste_nivel": null,
+      "notas": null,
+      "perfil": null,
+      "descripcion": "La línea permanente: el café que sostiene las conversaciones importantes. Tostado, molido y empacado por nosotros."
     },
     {
-      "nombre": "Café de origen",
+      "nombre": "VEREDA · ORIGEN",
       "uso": "Para los métodos manuales",
-      "ejemplo": true,
-      "origen": "Nariño, Colombia",
-      "finca": "Finca El Mirador, La Unión",
-      "variedad": "Castillo",
-      "proceso": "Honey",
-      "altura": "1.900 – 2.100 m s. n. m.",
-      "tueste": "Medio claro",
-      "tueste_nivel": 2,
-      "notas": ["Frutos rojos", "Miel", "Mandarina"],
-      "perfil": { "acidez": 4, "cuerpo": 3, "dulzor": 4 },
-      "descripcion": "Brillante y jugoso. En V60, Chemex u Origami se sienten la fruta y la miel."
+      "origen": "Valle del Cauca · cerca de Sevilla",
+      "finca": "La finca de don José",
+      "variedad": null,
+      "proceso": null,
+      "altura": "1.750 m s. n. m.",
+      "tueste": null,
+      "tueste_nivel": null,
+      "notas": null,
+      "perfil": null,
+      "descripcion": "Lotes limitados y numerados: un origen que se descubre. Cuando un lote se acaba, te lo decimos."
     }
   ],
 

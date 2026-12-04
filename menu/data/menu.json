@@ -1,23 +1,23 @@
 {
   "_como_editar": "Para cambiar un precio busca el producto y edita el numero de 'precio': se escribe sin puntos y sin signo de pesos (24900). Para agotar algo pon 'agotado': true. Para subirlo a la fila de arriba pon 'destacado': true. Para poner una foto, guarda el archivo en la carpeta assets/img/ y escribe su nombre en 'foto', por ejemplo \"foto\": \"capuchino.webp\". Si quieres que al abrir el producto se vean mas fotos, guardalas tambien y escribelas en \"fotos\": [\"capuchino-2.webp\", \"capuchino-3.webp\"]. Guarda y listo. Instrucciones completas en README.md, en esta misma carpeta.",
   "config": {
-    "nombre": "Café Conexión",
-    "tagline": "Ven por el café y quédate por la conexión",
+    "nombre": "VEREDA",
+    "tagline": "El origen se honra compartiéndolo.",
     "whatsapp": "573186545916",
     "instagram": "cafeconexion8",
     "moneda": "COP",
     "actualizado": "2026-11-25",
     "_como_llenar_el_cafe": "Este es el café que se usa en todas las bebidas marcadas con \"especialidad\". Llena lo que sepas y deja vacío lo demás: lo que quede vacío sencillamente no se muestra. Cuando cambies de lote, cambias acá y cambia en toda la carta.",
     "cafe": {
-      "origen": "",
-      "finca": "",
+      "origen": "Sevilla, Valle del Cauca",
+      "finca": "La finca de don José",
       "variedad": "",
       "proceso": "",
-      "altura": "",
+      "altura": "1.750 m s. n. m.",
       "tueste": "",
       "notas": [],
       "revisar": true,
-      "nota_revisar": "Sin llenar. Mientras esté vacío, la ficha del café no aparece en ningún producto."
+      "nota_revisar": "VEREDA (4-dic-2026): origen, finca y altura salen del manual de marca. Faltan variedad, proceso, tueste y notas del lote real: no se inventan."
     }
   },
   "espacio": {

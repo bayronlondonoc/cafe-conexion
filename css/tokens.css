@@ -1,144 +1,179 @@
-/* Café Conexión · tokens de marca
-   Cambiar la marca = editar este archivo. styles.css solo usa estos nombres.
-   Paleta: decisión del 28-sep-2026 (README.md → Decisiones).
-   Fuentes: Fraunces (titulares y nombres de platos) + Figtree (texto, botones y precios). */
+/* VEREDA · tokens de marca
+   Cambiar la marca = editar este archivo. styles.css y vereda.css solo usan estos nombres.
+   Fuente: manual de marca VEREDA (marca/vereda/brand-VEREDA.json, 5-jul-2026).
+   Paleta: Verde Palma, Verde Musgo, Café Tierra, Arena Natural, Blanco Roto, Tinta Cálida y Panela.
+   Proporción: 60 % Verde Palma y neutros claros · 30 % secundarios · 10 % Panela (acento).
+   Fuentes: Cormorant Garamond (titulares) + Jost (texto, botones y etiquetas). Se cargan con un
+   <link> en cada página (más rápido que @import).
 
-@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&display=swap');
+   Combinaciones del manual:
+     sí → Blanco Roto sobre Verde Palma · Tinta Cálida sobre Arena · Tinta Cálida sobre Panela
+     no → Verde Musgo sobre Arena (se pierde) · Café Tierra sobre Verde Palma · blanco sobre Panela
+   Los nombres viejos (--crema, --musgo, --pizarra…) se conservan para que styles.css siga
+   funcionando: ahora apuntan a los colores de VEREDA. */
 
 :root {
-  /* ---------- Paleta ---------- */
-  --crema: #FCF6F0;
-  --piedra: #E6E6DD;
-  --arena: #E4DBCD;
-  --tarjeta: #FCFAF6;
-  --musgo: #424A3D;
-  --musgo-hondo: #353C31;
-  --pizarra: #45556B;
-  --tinta: #2A2829;
-  --gris: #5E5C59;
-  --filete: #DDD6CE;
+  /* ---------- Paleta VEREDA ---------- */
+  --palma: #2E4B3A;          /* Verde Palma: identidad, fondos dominantes, botón principal */
+  --palma-honda: #223A2C;
+  --palma-noche: #182A20;
+  --musgo-v: #7C8C6E;        /* Verde Musgo: ilustración de línea y secciones (nunca texto sobre Arena) */
+  --tierra: #6B4A35;         /* Café Tierra: detalles, sellos, sobretítulos sobre fondos claros */
+  --arena-v: #EFE7DA;        /* Arena Natural: aire entre secciones */
+  --arena-honda: #E5DACA;
+  --blanco-roto: #FAF7F1;    /* Blanco Roto: fondo web y papelería */
+  --tinta-v: #1F1D1A;        /* Tinta Cálida: texto principal */
+  --panela: #C88A4B;         /* Panela: acento (CTA, hilos, detalles). Texto encima: Tinta Cálida */
+  --panela-honda: #B27537;
+  /* Colecciones (solo en sus secciones) */
+  --dorado: #C9A227;         /* VEREDA · ORIGEN */
+  --cafetal: #4A6B4F;        /* Colección Sevilla */
+  --cereza: #A6423A;
 
   /* Canales RGB para transparencias: rgb(var(--tinta-rgb) / .15) */
-  --tinta-rgb: 42 40 41;
-  --musgo-rgb: 66 74 61;
-  --crema-rgb: 252 246 240;
+  --palma-rgb: 46 75 58;
+  --musgo-v-rgb: 124 140 110;
+  --tierra-rgb: 107 74 53;
+  --arena-v-rgb: 239 231 218;
+  --panela-rgb: 200 138 75;
+  --dorado-rgb: 201 162 39;
+  --blanco-roto-rgb: 250 247 241;
+
+  /* Nombres heredados (styles.css y la portada del colibrí los usan) */
+  --crema: var(--blanco-roto);
+  --piedra: var(--arena-v);
+  --arena: var(--arena-honda);
+  --tarjeta: #FFFDF9;
+  --musgo: var(--palma);
+  --musgo-hondo: var(--palma-honda);
+  --pizarra: var(--tierra);
+  --tinta: var(--tinta-v);
+  --gris: #5A564F;
+  --filete: #E2D8C8;
+  --tinta-rgb: 31 29 26;
+  --musgo-rgb: var(--palma-rgb);
+  --crema-rgb: var(--blanco-roto-rgb);
 
   /* ---------- Papel de cada color en la web ---------- */
-  --fondo: var(--crema);               /* fondo base */
-  --fondo-alterno: var(--piedra);      /* secciones alternas: Menú, Reseñas */
-  --superficie: var(--arena);          /* bloques grandes: intro, Lo que hay, cierre, menú del celular */
+  --fondo: var(--blanco-roto);         /* fondo base */
+  --fondo-alterno: var(--arena-v);     /* secciones alternas */
+  --superficie: var(--arena-honda);    /* bloques grandes y menú del celular */
   --tarjeta-fondo: var(--tarjeta);
-  --texto: var(--tinta);
-  --texto-2: var(--gris);              /* descripciones y notas */
-  --primario: var(--musgo);            /* titulares y botón principal */
-  --primario-hover: var(--musgo-hondo);
-  --primario-texto: var(--crema);      /* texto sobre el primario */
-  --enlace: var(--musgo);              /* enlaces, íconos y anillo de foco */
-  --acento: var(--pizarra);            /* sobretítulos, etiqueta «Favorito», detalles: 5 % o menos */
+  --texto: var(--tinta-v);
+  --texto-2: var(--gris);              /* descripciones y notas (6,9:1 sobre Blanco Roto) */
+  --primario: var(--palma);            /* titulares y botón principal */
+  --primario-hover: var(--palma-honda);
+  --primario-texto: var(--blanco-roto);
+  --enlace: var(--palma);
+  --acento: var(--tierra);             /* sobretítulos y etiquetas (7,4:1 sobre Blanco Roto) */
+  --hilo: var(--panela);               /* líneas finas, subrayados y detalles: nunca texto chico */
+  --ilustracion: var(--musgo-v);       /* dibujos de línea */
   --borde: var(--filete);
-  --linea: rgb(var(--tinta-rgb) / .13);     /* filetes entre platos y filas */
-  --hover: rgb(var(--musgo-rgb) / .08);     /* fondo suave al pasar el mouse */
-  --placeholder: var(--piedra);        /* recuadros de foto pendiente */
-  --hero-fondo: var(--musgo);          /* se ve mientras no haya foto en el inicio */
-  --pie-fondo: var(--musgo);
-  --pie-texto: var(--crema);
+  --linea: rgb(var(--tinta-rgb) / .12);
+  --hover: rgb(var(--palma-rgb) / .06);
+  --placeholder: var(--arena-v);
+  --hero-fondo: var(--palma);
+  --pie-fondo: var(--palma);
+  --pie-texto: var(--blanco-roto);
   --marca-pendiente: #97502F;          /* solo vista previa: marco y etiqueta PENDIENTE */
-  --barra-fondo: rgb(var(--crema-rgb) / .96);   /* barra inferior del celular */
-  --pie-luz-calida: 151 80 47;         /* luces suaves del footer (canales RGB) */
-  --pie-luz-fria: 157 182 160;
+  --barra-fondo: rgb(var(--blanco-roto-rgb) / .94);
+  --pie-luz-calida: var(--panela-rgb);
+  --pie-luz-fria: var(--musgo-v-rgb);
 
   /* ---------- Tipografía ---------- */
-  --fuente-display: 'Fraunces', Georgia, 'Times New Roman', serif;
-  --fuente-texto: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --display-ajustes: 'SOFT' 100, 'WONK' 0;
+  --fuente-display: 'Cormorant Garamond', 'Cormorant', Garamond, Georgia, serif;
+  --fuente-texto: 'Jost', 'Futura', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --display-ajustes: normal;
 
-  --h1: clamp(2.5rem, 1.4rem + 4.6vw, 5rem);
-  --h1-alto: 1.02;
-  --h1-tracking: -0.02em;
-  --h1-peso: 560;
-  --h2: clamp(2rem, 1.3rem + 2.6vw, 3.5rem);
-  --h2-alto: 1.08;
-  --h2-tracking: -0.015em;
-  --h2-peso: 540;
-  --h3: clamp(1.35rem, 1.1rem + 0.8vw, 1.75rem);
-  --h3-alto: 1.2;
-  --h3-peso: 520;
-  --sobre: 0.78rem;
-  --sobre-peso: 600;
-  --sobre-tracking: 0.16em;
+  --h1: clamp(2.9rem, 1.6rem + 5vw, 6rem);
+  --h1-alto: 1;
+  --h1-tracking: 0.005em;
+  --h1-peso: 600;
+  --h2: clamp(2.3rem, 1.45rem + 3.2vw, 4.2rem);
+  --h2-alto: 1.04;
+  --h2-tracking: 0;
+  --h2-peso: 600;
+  --h3: clamp(1.5rem, 1.25rem + 0.9vw, 2rem);
+  --h3-alto: 1.15;
+  --h3-peso: 600;
+  --sobre: 0.75rem;                    /* etiquetas de territorio: Jost 500, mayúsculas espaciadas */
+  --sobre-peso: 500;
+  --sobre-tracking: 0.26em;
   --cuerpo: 1.0625rem;
-  --cuerpo-alto: 1.65;
+  --cuerpo-alto: 1.7;
   --pequeno: 0.875rem;
-  --pequeno-alto: 1.5;
-  --boton: 0.95rem;
-  --boton-peso: 600;
-  --boton-tracking: 0.01em;
-  --precio-peso: 600;
+  --pequeno-alto: 1.55;
+  --boton: 0.92rem;
+  --boton-peso: 500;
+  --boton-tracking: 0.06em;
+  --precio-peso: 500;
+  --marca-tracking: 0.32em;            /* el nombre VEREDA: serif sobria y espaciada */
 
   /* ---------- Formas y sombras ---------- */
-  --radio-sm: 10px;
-  --radio-md: 18px;
-  --radio-lg: 28px;
+  --radio-sm: 12px;
+  --radio-md: 22px;
+  --radio-lg: 36px;
+  --radio-arco: 999px 999px 26px 26px; /* ventana de casa de finca */
+  --radio-hoja: 120px 26px 120px 26px; /* hoja: dos esquinas abiertas */
   --pildora: 999px;
   --sombra-suave: 0 1px 2px rgb(var(--tinta-rgb) / .06);
-  --sombra-hover: 0 18px 40px -24px rgb(var(--musgo-rgb) / .35);
+  --sombra-hover: 0 24px 48px -28px rgb(var(--palma-rgb) / .42);
 
   /* ---------- Layout ---------- */
-  --contenedor: 1200px;
-  --margen: 20px;                      /* 32px en tablet y 48px en escritorio, abajo */
-  --pad-seccion: clamp(72px, 9vw, 128px);
+  --contenedor: 1240px;
+  --margen: 22px;                      /* 36px en tablet y 56px en escritorio, abajo */
+  --pad-seccion: clamp(88px, 11vw, 168px);
   --alto-cabecera: 64px;
   --alto-barra-movil: 70px;
 
-  /* ---------- Movimiento ---------- */
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  /* ---------- Movimiento: lento y con peso ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --t-micro: 160ms;
-  --t-ui: 320ms;
-  --t-reveal: 640ms;
-  --t-zoom: 16s;
-  --escalon: 70ms;                     /* retraso entre elementos que entran juntos */
-  --subida: 16px;                      /* recorrido del fundido hacia arriba */
+  --ease-suave: cubic-bezier(0.33, 0, 0.15, 1);
+  --t-micro: 180ms;
+  --t-ui: 360ms;
+  --t-reveal: 1000ms;
+  --t-zoom: 22s;
+  --escalon: 90ms;
+  --subida: 28px;
 }
 
-/* ---------- Tema de la página del café (cafe.html: <html data-tema="cafe">) ----------
-   Tostado oscuro, crema de leche y caramelo. Solo cambia los papeles: el resto del sitio
-   sigue con la paleta de arriba. */
+/* ---------- Página del café (cafe.html: <html data-tema="cafe">) ----------
+   Colección VEREDA · ORIGEN: Tinta Cálida, Café Tierra y Dorado Cosecha. Lotes que se descubren. */
 [data-tema="cafe"] {
-  --espresso: #15100D;
-  --tostado: #1E1612;
-  --grano: #2A1F19;
-  --tarjeta-cafe: #221913;
-  --crema-leche: #F2E6D8;
-  --cafe-con-leche: #C4B19E;
-  --caramelo: #E3A55A;
-  --caramelo-claro: #F0BE7E;
-  --cobre: #DE8052;
-  --cafe-rgb: 21 16 13;
-  --caramelo-rgb: 227 165 90;
-  --leche-rgb: 242 230 216;
+  --origen-fondo: #1F1D1A;
+  --origen-alterno: #27231F;
+  --origen-superficie: #302A24;
+  --origen-tarjeta: #2A2520;
+  --origen-texto: #F4EEE3;
+  --origen-texto-2: #CDBFAA;
+  --cafe-rgb: 31 29 26;
+  --leche-rgb: 244 238 227;
 
-  --fondo: var(--espresso);
-  --fondo-alterno: var(--tostado);
-  --superficie: var(--grano);
-  --tarjeta-fondo: var(--tarjeta-cafe);
-  --texto: var(--crema-leche);
-  --texto-2: var(--cafe-con-leche);
-  --primario: var(--caramelo);
-  --primario-hover: var(--caramelo-claro);
-  --primario-texto: var(--espresso);
-  --enlace: var(--caramelo);
-  --acento: var(--cobre);
+  --fondo: var(--origen-fondo);
+  --fondo-alterno: var(--origen-alterno);
+  --superficie: var(--origen-superficie);
+  --tarjeta-fondo: var(--origen-tarjeta);
+  --texto: var(--origen-texto);
+  --texto-2: var(--origen-texto-2);
+  --primario: var(--dorado);           /* Tinta Cálida encima: 6,9:1 */
+  --primario-hover: #D9B43F;
+  --primario-texto: var(--tinta-v);
+  --enlace: var(--dorado);
+  --acento: var(--panela);             /* 5,8:1 sobre Tinta Cálida */
+  --hilo: var(--dorado);
+  --ilustracion: #8C7258;
   --borde: rgb(var(--leche-rgb) / .12);
   --linea: rgb(var(--leche-rgb) / .12);
-  --hover: rgb(var(--caramelo-rgb) / .12);
-  --placeholder: var(--grano);
-  --hero-fondo: #0E0A08;
-  --pie-fondo: #0E0A08;
-  --pie-texto: var(--crema-leche);
-  --barra-fondo: rgb(var(--cafe-rgb) / .96);
-  --pie-luz-calida: 227 165 90;
-  --pie-luz-fria: 222 128 82;
+  --hover: rgb(var(--dorado-rgb) / .1);
+  --placeholder: var(--origen-superficie);
+  --hero-fondo: #14120F;
+  --pie-fondo: var(--palma-noche);
+  --pie-texto: var(--origen-texto);
+  --barra-fondo: rgb(var(--cafe-rgb) / .95);
+  --pie-luz-calida: var(--dorado-rgb);
+  --pie-luz-fria: var(--tierra-rgb);
+  --sombra-hover: 0 24px 48px -28px rgb(0 0 0 / .7);
 
   /* Capas de las tazas dibujadas */
   --capa-espresso: #4A2B1C;
@@ -148,147 +183,89 @@
   --capa-chocolate: #2E1810;
   --capa-almendras: #E6D5BC;
 
+  /* Nombres que styles.css usa en la página del café */
+  --espresso: var(--origen-fondo);
+  --tostado: var(--origen-alterno);
+  --grano: var(--origen-superficie);
+  --tarjeta-cafe: var(--origen-tarjeta);
+  --crema-leche: var(--origen-texto);
+  --cafe-con-leche: var(--origen-texto-2);
+  --caramelo: var(--dorado);
+  --caramelo-claro: #D9B43F;
+  --cobre: var(--panela);
+  --caramelo-rgb: var(--dorado-rgb);
+
   color-scheme: dark;
 }
 
-/* ---------- Tema de la página Fit (fit.html: <html data-tema="fit">) ----------
-   Claro y fresco, como el volante de la línea: menta, verde azulado y lila, con la salvia de
-   la dueña en los detalles. */
+/* ---------- Página Fit (fit.html: <html data-tema="fit">) ----------
+   Del universo de la Colección Sevilla: Verde Cafetal, Arena y un toque de Cereza de Café. */
 [data-tema="fit"] {
-  --menta: #F3F8F5;
-  --menta-2: #E6F1EC;
-  --menta-3: #DDEDE5;
-  --verde-azulado: #2E7268;
-  --verde-azulado-hondo: #235A52;
-  --lila: #7A5BA6;
-  --lila-claro: #EDE6F6;
-  --salvia: #9DB6A0;
-  --tinta-fit: #1E2B28;
-  --gris-fit: #55625E;
-  --fit-rgb: 46 114 104;
-  --tinta-fit-rgb: 30 43 40;
+  --fit-fondo: #F7F6F0;
+  --fit-alterno: #ECEEE4;
+  --fit-superficie: #E2E6D8;
+  --fit-rgb: 74 107 79;
 
-  --fondo: var(--menta);
-  --fondo-alterno: var(--menta-2);
-  --superficie: var(--menta-3);
+  --fondo: var(--fit-fondo);
+  --fondo-alterno: var(--fit-alterno);
+  --superficie: var(--fit-superficie);
   --tarjeta-fondo: #FFFFFF;
-  --texto: var(--tinta-fit);
-  --texto-2: var(--gris-fit);
-  --primario: var(--verde-azulado);
-  --primario-hover: var(--verde-azulado-hondo);
+  --primario: var(--cafetal);          /* blanco encima: 5,9:1 */
+  --primario-hover: #3B5840;
   --primario-texto: #FFFFFF;
-  --enlace: var(--verde-azulado);
-  --acento: var(--lila);
-  --borde: #D3E4DB;
-  --linea: rgb(var(--tinta-fit-rgb) / .12);
+  --enlace: var(--cafetal);
+  --acento: var(--cereza);
+  --borde: #DCE0D2;
   --hover: rgb(var(--fit-rgb) / .08);
-  --placeholder: var(--menta-2);
-  --hero-fondo: var(--verde-azulado);
-  --pie-fondo: #1F4F48;
-  --pie-texto: var(--menta);
-  --barra-fondo: rgb(243 248 245 / .96);
-  --pie-luz-calida: 122 91 166;
-  --pie-luz-fria: 157 182 160;
-  --sombra-hover: 0 18px 40px -24px rgb(var(--fit-rgb) / .45);
+  --placeholder: var(--fit-alterno);
+  --barra-fondo: rgb(247 246 240 / .95);
+  --sombra-hover: 0 24px 48px -28px rgb(var(--fit-rgb) / .45);
+
+  /* Nombres que styles.css usa en la página Fit */
+  --menta: var(--fit-fondo);
+  --menta-2: var(--fit-alterno);
+  --menta-3: var(--fit-superficie);
+  --verde-azulado: var(--cafetal);
+  --verde-azulado-hondo: #3B5840;
+  --lila: var(--cereza);
+  --lila-claro: #F3E4E0;
+  --salvia: var(--musgo-v);
+  --tinta-fit: var(--tinta-v);
+  --gris-fit: var(--gris);
+  --tinta-fit-rgb: var(--tinta-rgb);
 }
 
-/* ---------- Tema del inicio (index.html: <html data-tema="inicio">) ----------
-   Los colores de la marca, los de los afiches del colibrí, en su versión más suave: lino, arena,
-   oliva y malva, con la salvia de la dueña en las ramitas. La portada no cambia. */
+/* ---------- Inicio (index.html: <html data-tema="inicio">) ----------
+   La paleta base de VEREDA. La portada del colibrí no cambia. */
 [data-tema="inicio"] {
-  --lino-suave: #F8F3EC;
-  --arena-suave: #F0E8DC;
-  --arena-media: #E9DFCF;
-  --oliva-suave: #58643F;
-  --oliva-suave-honda: #465032;
-  --malva-suave: #7E525C;
-  --cacao-suave: #3A302A;
-  --cacao-suave-2: #6B5D53;
-  --oliva-suave-rgb: 88 100 63;
-  --cacao-suave-rgb: 58 48 42;
-
-  --fondo: var(--lino-suave);
-  --fondo-alterno: var(--arena-suave);
-  --superficie: var(--arena-media);
-  --tarjeta-fondo: #FFFCF7;
-  --texto: var(--cacao-suave);
-  --texto-2: var(--cacao-suave-2);
-  --primario: var(--oliva-suave);
-  --primario-hover: var(--oliva-suave-honda);
-  --primario-texto: #FFFCF7;
-  --enlace: var(--oliva-suave);
-  --acento: var(--malva-suave);
-  --borde: #E4D8C6;
-  --linea: rgb(var(--cacao-suave-rgb) / .12);
-  --hover: rgb(var(--oliva-suave-rgb) / .08);
-  --placeholder: var(--arena-suave);
-  --hero-fondo: #4F5A3A;
-  --pie-fondo: #3F4630;
-  --pie-texto: var(--lino-suave);
-  --barra-fondo: rgb(248 243 236 / .96);
-  --sombra-hover: 0 18px 40px -24px rgb(var(--oliva-suave-rgb) / .4);
-  --pie-luz-calida: 138 92 102;
-  --pie-luz-fria: 157 182 160;
+  --fondo: var(--blanco-roto);
 }
 
-/* ---------- Tema de la página de talleres (talleres.html: <html data-tema="talleres">) ----------
-   Lino, oliva y malva, como los afiches de los talleres del café. */
+/* ---------- Talleres (talleres.html: <html data-tema="talleres">) ----------
+   Encuentro: Café Tierra como principal, Verde Palma en los detalles. */
 [data-tema="talleres"] {
-  --lino: #F6EFE6;
-  --lino-2: #EEE3D4;
-  --lino-3: #E6D8C4;
-  --oliva: #5B6638;
-  --oliva-honda: #47502B;
-  --malva: #8E5A67;
-  --cacao: #3B2E28;
-  --cacao-2: #6A5A50;
-  --oliva-rgb: 91 102 56;
-  --cacao-rgb: 59 46 40;
-
-  --fondo: var(--lino);
-  --fondo-alterno: var(--lino-2);
-  --superficie: var(--lino-3);
-  --tarjeta-fondo: #FFFBF6;
-  --texto: var(--cacao);
-  --texto-2: var(--cacao-2);
-  --primario: var(--oliva);
-  --primario-hover: var(--oliva-honda);
-  --primario-texto: #FFFBF6;
-  --enlace: var(--oliva);
-  --acento: var(--malva);
-  --borde: #E2D3C0;
-  --linea: rgb(var(--cacao-rgb) / .13);
-  --hover: rgb(var(--oliva-rgb) / .08);
-  --placeholder: var(--lino-2);
-  --hero-fondo: var(--oliva);
-  --pie-fondo: #3F4728;
-  --pie-texto: var(--lino);
-  --barra-fondo: rgb(246 239 230 / .96);
-  --pie-luz-calida: 142 90 103;
-  --pie-luz-fria: 201 186 140;
-  --sombra-hover: 0 18px 40px -24px rgb(var(--oliva-rgb) / .45);
+  --primario: var(--tierra);           /* blanco encima: 8,3:1 */
+  --primario-hover: #573B29;
+  --enlace: var(--tierra);
+  --acento: var(--palma);
+  --hover: rgb(var(--tierra-rgb) / .07);
+  --sombra-hover: 0 24px 48px -28px rgb(var(--tierra-rgb) / .45);
+  --lino: var(--blanco-roto);
+  --lino-2: var(--arena-v);
+  --lino-3: var(--arena-honda);
+  --oliva: var(--tierra);
+  --oliva-honda: #573B29;
+  --malva: var(--palma);
+  --cacao: var(--tinta-v);
+  --cacao-2: var(--gris);
+  --oliva-rgb: var(--tierra-rgb);
+  --cacao-rgb: var(--tinta-rgb);
 }
 
 /* Breakpoints: 640px (sm), 1024px (md), 1280px (lg). */
 @media (min-width: 640px) {
-  :root { --margen: 32px; }
+  :root { --margen: 36px; }
 }
 @media (min-width: 1024px) {
-  :root { --margen: 48px; --alto-cabecera: 76px; --alto-barra-movil: 0px; }
+  :root { --margen: 56px; --alto-cabecera: 80px; --alto-barra-movil: 0px; }
 }
-
-/* ---------- Paletas alternativas ----------
-   Para cambiar de paleta entera se reemplaza el bloque «Papel de cada color» por uno de estos.
-
-   Paleta del JSON (marca_provisional):
-     --fondo: #F4EEE4; --fondo-alterno: #E9DFCF; --superficie: #9DB6A0; --tarjeta-fondo: #FFFDF9;
-     --texto: #23211E; --texto-2: #6B665E; --primario: #2F4436; --primario-hover: #243529;
-     --primario-texto: #F4EEE4; --enlace: #4A6653; --acento: #97502F; --borde: rgb(35 33 30 / .12);
-     --placeholder: #E3ECE4; --hero-fondo: #2F4436; --pie-fondo: #2F4436; --pie-texto: #F4EEE4;
-
-   Paleta del manual de marca (brand-CafeConexion.json):
-     --fondo: #FAF7F1; --fondo-alterno: #E7DCC9; --superficie: #9DB6A0; --tarjeta-fondo: #FAF7F1;
-     --texto: #2E332C; --texto-2: rgb(46 51 44 / .7); --primario: #4E6353; --primario-hover: #3E5043;
-     --primario-texto: #FAF7F1; --enlace: #4E6353; --acento: #B0552F; --borde: #E7DCC9;
-     --placeholder: #E7DCC9; --hero-fondo: #4E6353; --pie-fondo: #4E6353; --pie-texto: #FAF7F1;
-     (con el manual, las fuentes son Lora + Nunito Sans) */

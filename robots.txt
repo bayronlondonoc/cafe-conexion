@@ -3,9 +3,11 @@
 #
 #   User-agent: *
 #   Allow: /
+#   Disallow: /branding/
 #   Sitemap: https://cafeconexion.online/sitemap.xml
 #
 # (con el dominio definitivo si no es cafeconexion.online). Ver README.md.
+# /branding/ es el manual de marca de VEREDA: es interno y nunca se enlaza desde la web.
 
 User-agent: *
 Disallow: /

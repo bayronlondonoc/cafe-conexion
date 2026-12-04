@@ -1,7 +1,7 @@
 {
   "_about": "English translations only. Prices, badges, modifiers, destacado and agotado live ONLY in menu.json — never here. Anything missing from this file falls back to Spanish automatically.",
   "config": {
-    "tagline": "Come for the coffee, stay for the connection"
+    "tagline": "El origen se honra compartiéndolo."
   },
   "espacio": {
     "direccion": "Cl. 49 #78a-21, Estadio area, Medellín"

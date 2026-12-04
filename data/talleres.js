@@ -1,4 +1,4 @@
-/* Café Conexión · talleres (talleres.html y la sección «Próximos talleres» del inicio)
+/* VEREDA · talleres (talleres.html y la sección «Próximos talleres» del inicio)
    Cómo funciona:
    - Un taller con fecha sale en «Próximos talleres» (aquí y en el inicio) hasta que termina.
      Después pasa solo a «Ya pasaron», sin botón de reserva. No hay que borrarlo.

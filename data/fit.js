@@ -1,4 +1,4 @@
-/* Café Conexión · la página Fit (fit.html)
+/* VEREDA · la página Fit (fit.html)
    Productos y precios del volante de la línea Fit (29-sep-2026).
    Cambiar un precio: el número de "precio", sin puntos, sin signo de pesos y sin comillas.
    Los combos calculan solos el precio por separado y cuánto se ahorra.

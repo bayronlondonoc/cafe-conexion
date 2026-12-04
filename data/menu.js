@@ -1,4 +1,4 @@
-/* Café Conexión · los platos que muestra la web (inicio y página del café)
+/* VEREDA · los platos que muestra la web (inicio y página del café)
    Desde el 21-oct-2026 la web NO muestra precios: viven solo en la carta del QR,
    menu/data/menu.json. Los "precio" de acá ya no se ven: cambiarlos no cambia nada.
    "destacado": true lo sube a Favoritos de la casa.

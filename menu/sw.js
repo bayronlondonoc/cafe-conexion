@@ -1,4 +1,4 @@
-/* Café Conexión — la carta sin señal.
+/* VEREDA — la carta sin señal.
    Guarda la carta en el teléfono de quien ya la abrió: el segundo escaneo del
    código QR abre de una, y sigue abriendo aunque el wifi o los datos fallen.
 
@@ -11,7 +11,7 @@
 
 // El número de CACHE sube con cada diseño nuevo (igual que el ?v= de index.html):
 // al activarse, este archivo borra lo guardado con el número anterior.
-const CACHE = 'carta-v11'; // v11: el colibrí del celular huye al tocarlo, sin granito
+const CACHE = 'carta-v12'; // v12: VEREDA (colores, letra y nombre)
 const FOTOS = 'carta-fotos-v7'; // v7: hamburguesa de costilla con papas (25-nov), mismo nombre de archivo
 const TOPE_FOTOS = 160; // cabe lo que alguien alcanza a mirar en una visita
 
@@ -20,8 +20,8 @@ const TOPE_FOTOS = 160; // cabe lo que alguien alcanza a mirar en una visita
 const BASE = [
   './',
   'index.html',
-  'assets/css/carta.css?v=7',
-  'assets/js/carta.js?v=3',
+  'assets/css/carta.css?v=8',
+  'assets/js/carta.js?v=4',
   'data/menu.json',
   'assets/img/espacio.webp',
   'assets/img/colibri.png',
