@@ -1,4 +1,4 @@
-/* VEREDA · la página Fit
+/* Café Conexión · la página Fit
    Arma las tarjetas de «Para tomar» y «Para comer» y la lista de combos a partir de
    data/fit.js (CC_FIT). Los combos calculan el precio por separado y el ahorro. */
 

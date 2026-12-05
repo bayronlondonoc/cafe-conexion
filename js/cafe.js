@@ -1,4 +1,4 @@
-/* VEREDA · la página del café
+/* Café Conexión · la página del café
    Arma los dos cafés, los métodos con su guía, el mapa de sabor, las bebidas con su taza
    dibujada, el café frío y el café con licor. Datos: data/cafe.js (CC_CAFE) y data/menu.js
    (CC_MENU, de donde salen nombres, descripciones y fotos). Sin precios: viven solo en la carta. */
@@ -43,35 +43,24 @@
   var cafes = $('cafes-lista');
   if (cafes) {
     cafes.innerHTML = C.cafes.map(function (c, i) {
-      // Dato en null: en vista previa sale marcado PENDIENTE; en producción no aparece.
-      function pendienteDato(nombre) { return ' class="pendiente" data-pendiente="' + nombre + ' del lote real"'; }
       var datos = [['Origen', c.origen], ['Finca', c.finca], ['Variedad', c.variedad], ['Proceso', c.proceso], ['Altura', c.altura]]
-        .map(function (x) {
-          return x[1]
-            ? '<div><dt>' + x[0] + '</dt><dd>' + esc(x[1]) + '</dd></div>'
-            : '<div' + pendienteDato(x[0].toLowerCase()) + '><dt>' + x[0] + '</dt><dd>—</dd></div>';
-        }).join('');
+        .filter(function (x) { return x[1]; })
+        .map(function (x) { return '<div><dt>' + x[0] + '</dt><dd>' + esc(x[1]) + '</dd></div>'; }).join('');
       var escala = '';
       for (var n = 1; n <= 5; n++) escala += '<span' + (n <= c.tueste_nivel ? ' class="lleno"' : '') + '></span>';
-      var tueste = c.tueste
-        ? '<div class="tueste"><span class="tueste__texto">Tueste <strong>' + esc(c.tueste) + '</strong></span>' +
-          '<span class="tueste__escala" role="img" aria-label="Tueste ' + esc(c.tueste).toLowerCase() + ', ' + c.tueste_nivel + ' de 5">' + escala + '</span></div>'
-        : '<p class="tueste pendiente" data-pendiente="tueste del lote real"></p>';
-      var taza = c.notas && c.notas.length
-        ? '<p class="etiqueta-cafe__subtitulo">En la taza</p><ul class="notas" role="list">' + c.notas.map(function (nota) {
-            return '<li><span class="notas__punto" style="background:' + (COLORES_NOTA[nota.toLowerCase()] || 'var(--primario)') + '"></span>' + esc(nota) + '</li>';
-          }).join('') + '</ul>'
-        : '<p class="etiqueta-cafe__subtitulo pendiente" data-pendiente="notas de la taza del lote real (sin inventar)">En la taza</p>';
-      var perfil = c.perfil
-        ? '<dl class="perfil">' + barra('Acidez', c.perfil.acidez) + barra('Cuerpo', c.perfil.cuerpo) + barra('Dulzor', c.perfil.dulzor) + '</dl>'
-        : '';
       return '<article class="etiqueta-cafe" data-reveal>' +
         '<header class="etiqueta-cafe__cabeza"><p class="etiqueta-cafe__numero">0' + (i + 1) + '</p>' +
         '<div><p class="etiqueta-cafe__uso">' + esc(c.uso) + '</p><h3 class="etiqueta-cafe__nombre">' + esc(c.nombre) + '</h3></div>' +
         (c.ejemplo ? '<span class="ejemplo">Datos de ejemplo</span>' : '') + '</header>' +
         '<p class="etiqueta-cafe__desc">' + esc(c.descripcion) + '</p>' +
         '<dl class="etiqueta-cafe__datos">' + datos + '</dl>' +
-        tueste + taza + perfil +
+        '<div class="tueste"><span class="tueste__texto">Tueste <strong>' + esc(c.tueste) + '</strong></span>' +
+        '<span class="tueste__escala" role="img" aria-label="Tueste ' + esc(c.tueste).toLowerCase() + ', ' + c.tueste_nivel + ' de 5">' + escala + '</span></div>' +
+        '<p class="etiqueta-cafe__subtitulo">En la taza</p>' +
+        '<ul class="notas" role="list">' + (c.notas || []).map(function (nota) {
+          return '<li><span class="notas__punto" style="background:' + (COLORES_NOTA[nota.toLowerCase()] || 'var(--primario)') + '"></span>' + esc(nota) + '</li>';
+        }).join('') + '</ul>' +
+        '<dl class="perfil">' + barra('Acidez', c.perfil.acidez) + barra('Cuerpo', c.perfil.cuerpo) + barra('Dulzor', c.perfil.dulzor) + '</dl>' +
         '</article>';
     }).join('');
   }
@@ -146,7 +135,7 @@
     var cafe = C.cafes.filter(function (c) { return String(c.origen || '').toLowerCase().indexOf(region) === 0; })[0];
     if (!cafe) return;
     li.classList.add('es-nuestra');
-    li.insertAdjacentHTML('beforeend', '<span class="region__tag">Aquí está la finca de don José</span>');
+    li.insertAdjacentHTML('beforeend', '<span class="region__tag">De aquí viene el ' + esc(cafe.nombre.charAt(0).toLowerCase() + cafe.nombre.slice(1)) + '</span>');
   });
 
   /* Las tazas se llenan cuando entran en pantalla. */

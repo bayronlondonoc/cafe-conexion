@@ -1,4 +1,4 @@
-/* VEREDA · comportamiento de la página
+/* Café Conexión · comportamiento de la página
    Intro, animaciones al bajar, header, menú del celular, abierto/cerrado, WhatsApp, mapa,
    JSON-LD y medición.
    Los datos salen de data/site.js (window.CC_SITE). Si falta un dato, el bloque queda
@@ -274,7 +274,7 @@
     var s = (SITE.secciones || {}).nosotros || {}, sec = $('#historia'), cont = $('#nosotros-contenido');
     if (!sec || !cont || !s.publicar || !s.capitulos || !s.capitulos.length) return;
     var foto = s.foto
-      ? '<figure class="nosotros__foto"><img src="' + esc(s.foto) + '" alt="' + esc(s.foto_alt || 'La familia y el equipo de VEREDA') + '" width="800" height="1000" loading="lazy" decoding="async"></figure>'
+      ? '<figure class="nosotros__foto"><img src="' + esc(s.foto) + '" alt="' + esc(s.foto_alt || 'La dueña y el equipo de Café Conexión') + '" width="800" height="1000" loading="lazy" decoding="async"></figure>'
       : '<figure class="ph ph--retrato pendiente" data-pendiente="foto de la dueña y el equipo">' + CC.camara + '<figcaption>La dueña y el equipo</figcaption></figure>';
     cont.innerHTML = foto + '<div class="nosotros__historia">' +
       (s.titulo ? '<p class="nosotros__titulo">' + esc(s.titulo) + '</p>' : '') +
@@ -344,7 +344,7 @@
     boton.addEventListener('click', function () {
       var f = d.createElement('iframe');
       f.src = 'https://maps.google.com/maps?q=' + q + '&z=17&output=embed';
-      f.title = 'Mapa de ' + (N.nombre || 'VEREDA') + ' en Google Maps';
+      f.title = 'Mapa de ' + (N.nombre || 'Café Conexión') + ' en Google Maps';
       f.loading = 'lazy';
       f.referrerPolicy = 'no-referrer-when-downgrade';
       f.allowFullscreen = true;
@@ -473,8 +473,8 @@
     d.head.appendChild(script);
   }
 
-  /* ---------- Intro VEREDA ----------
-     La coreografía está en CSS (styles.css → Movimiento y vereda.css → Intro). Acá solo se salta con clic, toque,
+  /* ---------- Intro «Conexión» ----------
+     La coreografía está en CSS (styles.css → Movimiento). Acá solo se salta con clic, toque,
      tecla o scroll, se mide cuándo la saltaron y se retira la capa al terminar. */
   function intro() {
     var capa = $('.capa-intro');

@@ -1,4 +1,4 @@
-/* VEREDA · la carta en el inicio
+/* Café Conexión · la carta en el inicio
    Los métodos manuales, los favoritos y la barra salen de data/menu.js (window.CC_MENU).
    Sin precios (Bayron, 21-oct-2026): viven solo en la carta (menu/), para que no se
    descuadren; los botones de cada sección llevan allá (negocio.menu_url en data/site.js). */

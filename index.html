@@ -3,51 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>VEREDA | Café de origen en Laureles–Estadio, Medellín</title>
-<meta name="description" content="Café colombiano de origen, de la finca de don José cerca de Sevilla, Valle. Cinco métodos manuales, cocina para compartir y una barra para brindar en la Cl. 49 #78A-21, sector Estadio, Medellín.">
+<title>Café Conexión | Café y brunch en Laureles–Estadio, Medellín</title>
+<meta name="description" content="Café de especialidad, cinco métodos manuales, brunch, hamburguesas, pizzas y cócteles en la Cl. 49 #78A-21, sector Estadio, Medellín.">
 <!-- Vista previa: la página no se indexa. Al pasar a producción se borra esta línea (README.md). -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#FAF7F1">
+<meta name="theme-color" content="#F8F3EC">
 
 <meta property="og:locale" content="es_CO">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="VEREDA">
-<meta property="og:title" content="VEREDA | Café de origen en Laureles–Estadio, Medellín">
-<meta property="og:description" content="Café colombiano de origen, de la finca de don José cerca de Sevilla, Valle. Cinco métodos manuales, cocina para compartir y una barra para brindar en la Cl. 49 #78A-21, sector Estadio, Medellín.">
+<meta property="og:site_name" content="Café Conexión">
+<meta property="og:title" content="Café Conexión | Café y brunch en Laureles–Estadio, Medellín">
+<meta property="og:description" content="Café de especialidad, cinco métodos manuales, brunch, hamburguesas, pizzas y cócteles en la Cl. 49 #78A-21, sector Estadio, Medellín.">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="icon" href="assets/brand/favicon-32.png?v=20261204" sizes="32x32" type="image/png">
-<link rel="icon" href="assets/brand/favicon-192.png?v=20261204" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png?v=20261204">
+<link rel="icon" href="assets/brand/favicon-32.png?v=20261023" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/brand/favicon-192.png?v=20261023" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png?v=20261023">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,300..700;1,300..500&display=swap">
 
 <script>
-/* Antes de pintar: marca que hay JavaScript y decide si la intro VEREDA se muestra (una vez por
-   sesión, solo al llegar desde fuera del sitio y nunca con movimiento reducido). También prepara
-   la transición entre páginas: la nueva se abre en círculo desde donde se hizo clic. */
-(function (h, w) {
-  h.classList.add('js', 'vjs');
+/* Antes de pintar: marca que hay JavaScript y decide si la intro se muestra
+   (una vez por sesión y nunca con movimiento reducido). */
+(function (h) {
+  h.classList.add('js');
   try {
-    var quieto = w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var interno = document.referrer && document.referrer.indexOf(location.origin + '/') === 0;
-    if (!quieto && !interno && !document.prerendering && !sessionStorage.getItem('vereda_intro_vista')) {
+    var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!quieto && !sessionStorage.getItem('cc_intro_vista')) {
       h.classList.add('intro');
-      sessionStorage.setItem('vereda_intro_vista', '1');
+      sessionStorage.setItem('cc_intro_vista', '1');
     }
   } catch (e) {}
-  w.addEventListener('pagereveal', function (e) {
-    try {
-      var c = sessionStorage.getItem('vereda_vt');
-      sessionStorage.removeItem('vereda_vt');
-      if (!e.viewTransition || !c) return;
-      var p = c.split(',');
-      h.style.setProperty('--vt-x', p[0] + '%');
-      h.style.setProperty('--vt-y', p[1] + '%');
-    } catch (er) {}
-  });
-})(document.documentElement, window);
+})(document.documentElement);
 </script>
 <script>
 /* Colibrí de la portada: antes de pintar, decide si entra volando (siempre, menos con movimiento
@@ -61,27 +48,22 @@
 })(document.documentElement);
 </script>
 
-<link rel="stylesheet" href="css/tokens.css?v=20261204-1">
+<link rel="stylesheet" href="css/tokens.css?v=20261021-1">
 <link rel="stylesheet" href="css/styles.css?v=20261109-1">
 <link rel="stylesheet" href="css/hero-colibri.css?v=20261002-1">
-<link rel="stylesheet" href="css/vereda.css?v=20261204-2">
-<script type="speculationrules">
-{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/menu/*"}},{"not":{"selector_matches":"[target=_blank], [data-menu], [data-wa], [data-maps]"}}]},"eagerness":"moderate"}]}
-</script>
 
-<script src="data/site.js?v=20261204-1" defer></script>
+<script src="data/site.js?v=20261021-1" defer></script>
 <script src="data/menu.js?v=20261023-1" defer></script>
 <script src="data/talleres.js?v=20261021-1" defer></script>
 <script src="data/creditos.js?v=20261023-2" defer></script>
-<script src="js/main.js?v=20261204-1" defer></script>
+<script src="js/main.js?v=20261021-1" defer></script>
 <script src="js/menu.js?v=20261021-1" defer></script>
-<script src="js/talleres.js?v=20261204-1" defer></script>
+<script src="js/talleres.js?v=20261021-1" defer></script>
 <script src="js/vendor/gsap.min.js" defer></script>
 <script src="js/vendor/ScrollTrigger.min.js" defer></script>
 <script src="js/hero-colibri.js?v=20261002-1" defer></script>
 <script src="js/colibri-cacao.js?v=20261026-1" defer></script>
 <script src="js/colibri-scroll.js?v=20261026-2" defer></script>
-<script src="js/vereda.js?v=20261204-1" defer></script>
 </head>
 <body data-pagina="inicio">
 
@@ -103,38 +85,28 @@
 
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-<!-- Intro VEREDA: se dibujan el suelo, dos montañas, el camino y la palma de cera; el nombre se
-     cierra desde muy espaciado y la pantalla se abre en círculo (1,8 s, css/vereda.css).
+<!-- Intro «Conexión»: dos puntos se encuentran, aparece el nombre y la pantalla se abre.
      Solo existe si el script del head agregó la clase .intro; sin JavaScript no aparece. -->
 <div class="capa-intro" aria-hidden="true">
-  <div class="intro__centro">
-    <svg class="intro__dibujo" viewBox="0 0 100 92">
-      <path class="intro__trazo" style="--d:0" d="M4 86H96" pathLength="1"/>
-      <path class="intro__trazo" style="--d:1" d="M8 86L34 46L50 68" pathLength="1"/>
-      <path class="intro__trazo" style="--d:2" d="M50 68L66 42L92 86" pathLength="1"/>
-      <path class="intro__trazo intro__trazo--panela" style="--d:3" d="M40 86C45 81 47 75 49.4 68.6" pathLength="1"/>
-      <path class="intro__trazo intro__trazo--panela" style="--d:3" d="M60 86C55 81 53 75 50.6 68.6" pathLength="1"/>
-      <path class="intro__trazo" style="--d:4" d="M50 68C50.6 52 49.4 36 50 22" pathLength="1"/>
-      <path class="intro__trazo" style="--d:5" d="M50 22C44 18.5 38 20 33 25.5" pathLength="1"/>
-      <path class="intro__trazo" style="--d:5" d="M50 22C56 18.5 62 20 67 25.5" pathLength="1"/>
-      <path class="intro__trazo" style="--d:6" d="M50 22C46 15.5 41 13.5 36.5 14.5" pathLength="1"/>
-      <path class="intro__trazo" style="--d:6" d="M50 22C54 15.5 59 13.5 63.5 14.5" pathLength="1"/>
-      <path class="intro__trazo" style="--d:7" d="M50 22C50 16.5 51 12 52.6 8" pathLength="1"/>
-    </svg>
-    <span class="intro__marca"></span>
-    <p class="intro__lema">Café de origen</p>
-  </div>
+  <svg class="intro__lineas" viewBox="0 0 1000 2" preserveAspectRatio="none">
+    <path class="intro__linea" d="M0 1H500" pathLength="1"/>
+    <path class="intro__linea" d="M1000 1H500" pathLength="1"/>
+  </svg>
+  <span class="intro__punto intro__punto--izq"></span>
+  <span class="intro__punto intro__punto--der"></span>
+  <span class="intro__anillo"></span>
+  <p class="intro__marca">Café Conexión</p>
 </div>
 
 <header class="cabecera" id="cabecera">
   <div class="cabecera__inner contenedor">
-    <a class="marca" href="index.html" aria-current="page"><span class="marca__logo" aria-hidden="true"></span><span class="visually-hidden">Vereda</span></a>
+    <a class="marca" href="index.html" aria-current="page"><img class="marca__colibri" src="assets/brand/colibri.png" alt="" width="40" height="40" decoding="async"><span class="marca__texto">Café Conexión</span></a>
     <nav class="nav" aria-label="Principal">
       <ul class="nav__lista">
-        <li><a href="nosotros.html">Origen</a></li>
         <li class="nav__cafe"><a href="cafe.html"><svg class="icono icono--grano" aria-hidden="true"><use href="#i-grano"/></svg>Café</a></li>
         <li class="nav__fit"><a href="fit.html"><svg class="icono icono--pesa" aria-hidden="true"><use href="#i-pesa"/></svg>Fit</a></li>
         <li class="nav__talleres"><a href="talleres.html"><svg class="icono icono--taller" aria-hidden="true"><use href="#i-taller"/></svg>Talleres</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="espacio.html">El espacio</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
@@ -151,10 +123,10 @@
   <nav aria-label="Menú del sitio">
     <ul class="menu-movil__lista">
       <li><a href="index.html" aria-current="page">Inicio</a></li>
-      <li><a href="nosotros.html">Origen</a></li>
       <li class="menu-movil__cafe"><a href="cafe.html"><svg class="icono icono--grano" aria-hidden="true"><use href="#i-grano"/></svg>Café</a></li>
       <li class="menu-movil__fit"><a href="fit.html"><svg class="icono icono--pesa" aria-hidden="true"><use href="#i-pesa"/></svg>Fit</a></li>
       <li class="menu-movil__talleres"><a href="talleres.html"><svg class="icono icono--taller" aria-hidden="true"><use href="#i-taller"/></svg>Talleres</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
       <li><a href="espacio.html">El espacio</a></li>
       <li><a href="contacto.html">Contacto</a></li>
     </ul>
@@ -168,7 +140,7 @@
 <main id="contenido" tabindex="-1">
 <!-- 1 · Inicio -->
   <section class="hero hero--colibri" id="inicio" aria-labelledby="hero-titulo" data-colibri>
-    <!-- Colibrí de la portada: el cafetal, «Vereda» gigante y el colibrí que entra volando.
+    <!-- Colibrí de la portada: el cafetal, «Café Conexión» gigante y el colibrí que entra volando.
          Estilos en css/hero-colibri.css y movimiento en js/hero-colibri.js (README.md). -->
     <div class="hero__media">
       <div class="colibri__fondo" data-colibri-fondo>
@@ -180,7 +152,7 @@
     </div>
     <div class="hero__velo" aria-hidden="true"></div>
     <div class="colibri__escena" aria-hidden="true">
-      <p class="colibri__nombre" data-colibri-nombre><span class="colibri__nombre-in" data-colibri-nombre-in><span class="colibri__palabra">Vereda</span></span></p>
+      <p class="colibri__nombre" data-colibri-nombre><span class="colibri__nombre-in" data-colibri-nombre-in><span class="colibri__palabra">Café</span> <span class="colibri__palabra">Conexión</span></span></p>
       <div class="colibri__ave" data-colibri-ave>
         <picture>
           <source media="(max-width: 599px)" srcset="assets/colibri/poster-m.webp" width="480" height="294">
@@ -192,9 +164,9 @@
     <div class="hero__contenido contenedor">
       <p class="estado estado--hero pendiente" data-estado data-pendiente="horarios (aviso «Abierto ahora / Cerrado»)"></p>
       <div class="hero__seq">
-        <p class="sobretitulo">Café de origen · Medellín</p>
-        <h1 class="hero__titulo" id="hero-titulo">Café para sentarse y conversar.</h1>
-        <p class="hero__sub">Café colombiano de origen, cocina para compartir y una barra para brindar, en la Calle 49 del sector Estadio.</p>
+        <p class="sobretitulo">Medellín · Sector Estadio</p>
+        <h1 class="hero__titulo" id="hero-titulo">Ven por el café. Quédate por la conexión.</h1>
+        <p class="hero__sub">Café de especialidad, cocina para compartir y una barra para brindar, en la Calle 49 del sector Estadio.</p>
         <div class="hero__ctas">
           <a class="boton boton--primario boton--grande" href="index.html#favoritos" data-menu data-ubicacion="hero">Ver menú<svg class="flecha-ext" aria-hidden="true"><use href="#i-externo"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
         </div>
@@ -224,23 +196,12 @@
     </aside>
   </section>
 
-  <!-- 2 · Manifiesto: la frase se enciende palabra por palabra mientras se lee (js/vereda.js) -->
-  <section class="manifiesto" id="manifiesto" aria-labelledby="manifiesto-titulo" data-manifiesto data-camino="Lo que creemos">
-    <div class="contenedor">
-      <p class="sobretitulo sobretitulo--centro">Lo que creemos</p>
-      <h2 class="manifiesto__frase" id="manifiesto-titulo" data-frase>El origen se honra <em>compartiéndolo.</em></h2>
-      <p class="manifiesto__texto">Somos café colombiano de origen. Nace en una finca cerca de Sevilla, Valle del Cauca. Llega a la Calle 49 para acompañar lo importante: una pausa, una mesa, una conversación.</p>
-      <p class="manifiesto__firma">Vereda</p>
-    </div>
-    <span class="label-territorio" aria-hidden="true">Sevilla, Valle · 1.750 msnm</span>
-  </section>
-
   <!-- 2b · Próximos talleres: desde data/talleres.js (js/talleres.js). Sin talleres próximos, no se ve. -->
   <section class="seccion seccion--alterna" id="talleres-inicio" hidden aria-labelledby="talleres-inicio-titulo">
     <div class="contenedor">
       <header class="seccion__cabeza" data-reveal>
         <p class="sobretitulo">Talleres</p>
-        <h2 id="talleres-inicio-titulo">Próximos talleres en VEREDA.</h2>
+        <h2 id="talleres-inicio-titulo">Próximos talleres en Conexión.</h2>
         <p class="seccion__intro">Cupos limitados. Reserva el tuyo por WhatsApp.</p>
       </header>
       <ul class="talleres-mini" id="talleres-inicio-lista" role="list"></ul>
@@ -249,11 +210,11 @@
   </section>
 
   <!-- 3 · El café: los cinco métodos manuales, desde data/menu.js -->
-  <section class="seccion seccion--alterna" id="metodos" aria-labelledby="metodos-titulo">
+  <section class="seccion" id="metodos" aria-labelledby="metodos-titulo">
     <div class="contenedor">
       <header class="seccion__cabeza" data-reveal>
-        <p class="sobretitulo">Ritual</p>
-        <h2 id="metodos-titulo" data-palabras>Cinco maneras de preparar tu café.</h2>
+        <p class="sobretitulo">El café</p>
+        <h2 id="metodos-titulo">Cinco maneras de preparar tu café.</h2>
         <p class="seccion__intro">Métodos manuales para compartir: cada uno sale para 2 tazas.</p>
       </header>
       <ul class="metodos" id="metodos-lista" role="list"></ul>
@@ -261,155 +222,12 @@
     </div>
   </section>
 
-  <!-- 4 · El origen: escena fija que el scroll dibuja, en cuatro capítulos (js/vereda.js → historia).
-       Sin JavaScript se ve completa: el dibujo terminado y los capítulos en lista. -->
-  <section class="historia" id="origen" aria-labelledby="historia-titulo" data-historia data-camino="Origen">
-    <div class="historia__escena">
-      <div class="historia__dibujo" aria-hidden="true">
-        <svg viewBox="0 0 600 440">
-          <!-- 1998: la cordillera, el valle y el camino -->
-          <path class="tz tz--fina" style="--a:0;--b:0.16" d="M0 214L58 186L104 200L158.1 158.9M235.9 178.9L280 150L338 182L389.1 147.4M467.8 173.5L522 150L600 182" pathLength="1"/>
-          <path class="tz" style="--a:0;--b:0.1" d="M0 330H252M350 330H600" pathLength="1"/>
-          <path class="tz" style="--a:0.02;--b:0.2" d="M18 330L190 120L300 261L420 108L582 330" pathLength="1"/>
-          <path class="tz tz--panela" style="--a:0.1;--b:0.24" d="M298 262C288 300 318 326 282 366S226 414 210 440" pathLength="1"/>
-          <path class="tz tz--panela" style="--a:0.1;--b:0.24" d="M302 262C310 300 340 328 314 368S300 414 336 440" pathLength="1"/>
-          <!-- 1.750 msnm: la curva de nivel de la finca -->
-          <path class="tz tz--panela" style="--a:0.28;--b:0.4" d="M133 190C170 197 210 185 245 190" pathLength="1"/>
-          <path class="tz tz--panela" style="--a:0.32;--b:0.45" d="M356 190C392 183 440 197 480 190" pathLength="1"/>
-          <text class="historia__cota" x="417" y="218" text-anchor="middle">1.750 msnm</text>
-          <!-- Hoy: la finca, los surcos de café y la palma de cera -->
-          <path class="tz" style="--a:0.5;--b:0.6" d="M338 268V252L352 241L366 252V268Z" pathLength="1"/>
-          <path class="tz tz--fina" style="--a:0.56;--b:0.62" d="M349 268V259H355V268" pathLength="1"/>
-          <path class="tz tz--fina" style="--a:0.54;--b:0.64" d="M188 214a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0" pathLength="1"/>
-          <path class="tz tz--fina" style="--a:0.56;--b:0.66" d="M176 236a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0" pathLength="1"/>
-          <path class="tz tz--fina" style="--a:0.58;--b:0.69" d="M164 258a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0" pathLength="1"/>
-          <path class="tz tz--fina" style="--a:0.57;--b:0.67" d="M392 236a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0" pathLength="1"/>
-          <path class="tz tz--fina" style="--a:0.6;--b:0.71" d="M404 258a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0m5 0a5 5 0 0 1 10 0" pathLength="1"/>
-          <path class="tz" style="--a:0.5;--b:0.62" d="M136 404C140 330 132 250 138 168" pathLength="1"/>
-          <path class="tz" style="--a:0.58;--b:0.68" d="M138 168C130 162 120 163 112 170M138 168C146 162 156 163 164 170" pathLength="1"/>
-          <path class="tz" style="--a:0.6;--b:0.7" d="M138 168C132 158 124 154 116 155M138 168C144 158 152 154 160 155M138 168C138 160 140 152 143 146" pathLength="1"/>
-          <!-- Aquí: cae la noche, la luna y una taza servida en la mesa -->
-          <path class="tz" style="--a:0.76;--b:0.86" d="M516 64a16 16 0 1 1-32 0a16 16 0 1 1 32 0" pathLength="1"/>
-          <path class="tz" style="--a:0.8;--b:0.88" d="M392 412H578" pathLength="1"/>
-          <path class="tz tz--panela" style="--a:0.84;--b:0.94" d="M436 372H504C504 398 488 408 470 408C452 408 436 398 436 372Z" pathLength="1"/>
-          <path class="tz" style="--a:0.86;--b:0.95" d="M420 410C446 418 494 418 520 410" pathLength="1"/>
-          <path class="tz tz--panela" style="--a:0.9;--b:0.97" d="M504 380C520 378 522 396 502 398" pathLength="1"/>
-        </svg>
-      </div>
-      <div class="historia__textos">
-        <p class="sobretitulo">Origen</p>
-        <h2 class="historia__titulo" id="historia-titulo">Todo empezó con un Jeep Willys.</h2>
-        <ol class="historia__capitulos" role="list">
-          <li class="capitulo-h">
-            <p class="capitulo-h__num">1998</p>
-            <p>Don José vendió su Jeep Willys y compró una finca cerca de Sevilla, Valle, para sembrar café.</p>
-          </li>
-          <li class="capitulo-h">
-            <p class="capitulo-h__num">1.750 <small>msnm</small></p>
-            <p>Allá, en la cordillera, a 1.750 metros sobre el nivel del mar, crece el café de la finca.</p>
-          </li>
-          <li class="capitulo-h">
-            <p class="capitulo-h__num">Hoy</p>
-            <p>Su familia sostiene ese legado. La tostión, la molienda y el empaque también son nuestros.</p>
-          </li>
-          <li class="capitulo-h">
-            <p class="capitulo-h__num">Aquí</p>
-            <p>Y en la Calle 49 lo compartimos taza a taza. Porque el origen se honra compartiéndolo.</p>
-          </li>
-        </ol>
-        <div class="historia__pasos" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-        <a class="enlace-flecha" href="nosotros.html">Conoce la historia completa<svg class="flecha" aria-hidden="true"><use href="#i-flecha"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5 · Palabra de VEREDA: curvas de nivel vivas en WebGL que se levantan con el cursor
-       (js/vereda.js → topo). Sin WebGL quedan unas curvas quietas hechas con CSS. -->
-  <section class="palabra palabra--continua" aria-labelledby="palabra-titulo" data-oscuro data-camino="Encuentro">
-    <canvas class="palabra__topo" data-topo="#7C8C6E,#EFE7DA,#C88A4B" aria-hidden="true"></canvas>
-    <div class="contenedor">
-      <p class="sobretitulo sobretitulo--centro">Encuentro</p>
-      <h2 class="palabra__frase" id="palabra-titulo" data-palabras>Donde el café se vuelve <em>encuentro.</em></h2>
-      <p class="palabra__pie">Curvas de nivel como las de un mapa de la cordillera. La línea <b>panela</b> marca los 1.750 metros donde crece el café de la finca.<span class="solo-puntero"> Pasa el cursor: la montaña se levanta.</span></p>
-    </div>
-    <div class="sello" aria-hidden="true">
-      <svg viewBox="0 0 120 120">
-        <defs><path id="sello-palabra" d="M60 60m-47 0a47 47 0 1 1 94 0a47 47 0 1 1-94 0"/></defs>
-        <g class="sello__giro"><text class="sello__texto"><textPath href="#sello-palabra" textLength="292">Café de origen · Sevilla, Valle ·</textPath></text></g>
-        <circle cx="60" cy="60" r="35" fill="none" stroke="currentColor" stroke-width=".7" opacity=".45"/>
-        <g class="sello__centro" transform="translate(37 39) scale(.46)"><path d="M8 86L34 46L50 68L66 42L92 86"/><path d="M40 86C45 81 47 75 49.4 68.6M60 86C55 81 53 75 50.6 68.6"/><path d="M50 68C50.6 52 49.4 36 50 22"/><path d="M50 22C44 18.5 38 20 33 25.5M50 22C56 18.5 62 20 67 25.5M50 22C46 15.5 41 13.5 36.5 14.5M50 22C54 15.5 59 13.5 63.5 14.5M50 22C50 16.5 51 12 52.6 8"/></g>
-      </svg>
-    </div>
-  </section>
-
-  <!-- 6 · Colección: las bolsas de VEREDA, cada una con su paleta (detalle en cafe.html#colecciones) -->
-  <section class="seccion seccion--alterna" id="colecciones-inicio" aria-labelledby="colecciones-titulo">
-    <div class="contenedor">
-      <header class="seccion__cabeza" data-reveal>
-        <p class="sobretitulo">Colección</p>
-        <h2 id="colecciones-titulo" data-palabras>Un territorio de Colombia en tu mesa.</h2>
-        <p class="seccion__intro">Cada bolsa de 340 g es una pieza de colección que narra un territorio. En grano o molido.</p>
-      </header>
-      <ul class="colecciones-mini" role="list">
-        <li data-reveal>
-          <div class="coleccion__escena" style="--c1:#2E4B3A;--c2:#EFE7DA;--c3:#C88A4B">
-            <span class="coleccion__label">Línea permanente</span>
-            <div class="bolsa">
-              <div class="bolsa__etiqueta">
-                <span class="bolsa__marca" role="img" aria-label="VEREDA"></span>
-                <svg class="bolsa__dibujo" viewBox="0 0 100 92" aria-hidden="true"><path d="M8 86L34 46L50 68L66 42L92 86"/><path d="M40 86C45 81 47 75 49.4 68.6M60 86C55 81 53 75 50.6 68.6"/><path d="M50 68C50.6 52 49.4 36 50 22"/><path d="M50 22C44 18.5 38 20 33 25.5M50 22C56 18.5 62 20 67 25.5M50 22C46 15.5 41 13.5 36.5 14.5M50 22C54 15.5 59 13.5 63.5 14.5M50 22C50 16.5 51 12 52.6 8"/></svg>
-                <span class="bolsa__linea">Raíz</span>
-              </div>
-              <span class="bolsa__peso">340 g</span>
-            </div>
-            <div class="coleccion__franja" aria-hidden="true"><span style="background:#2E4B3A"></span><span style="background:#EFE7DA"></span><span style="background:#C88A4B"></span></div>
-          </div>
-          <h3>VEREDA · <span>RAÍZ</span></h3>
-          <p>El café que sostiene las conversaciones importantes.</p>
-        </li>
-        <li data-reveal>
-          <div class="coleccion__escena" style="--c1:#1F1D1A;--c2:#C9A227;--c3:#1F1D1A">
-            <span class="coleccion__label">Lotes numerados</span>
-            <div class="bolsa">
-              <div class="bolsa__etiqueta">
-                <span class="bolsa__marca" role="img" aria-label="VEREDA"></span>
-                <svg class="bolsa__dibujo" viewBox="0 0 100 92" aria-hidden="true"><path d="M8 86L34 46L50 68L66 42L92 86"/><path d="M40 86C45 81 47 75 49.4 68.6M60 86C55 81 53 75 50.6 68.6"/><path d="M50 68C50.6 52 49.4 36 50 22"/><path d="M50 22C44 18.5 38 20 33 25.5M50 22C56 18.5 62 20 67 25.5M50 22C46 15.5 41 13.5 36.5 14.5M50 22C54 15.5 59 13.5 63.5 14.5M50 22C50 16.5 51 12 52.6 8"/></svg>
-                <span class="bolsa__linea">Origen</span>
-              </div>
-              <span class="bolsa__peso">340 g</span>
-            </div>
-            <div class="coleccion__franja" aria-hidden="true"><span style="background:#1F1D1A"></span><span style="background:#C9A227"></span><span style="background:#1F1D1A"></span></div>
-          </div>
-          <h3>VEREDA · <span>ORIGEN</span></h3>
-          <p>Lotes limitados y numerados: un origen que se descubre.</p>
-        </li>
-        <li data-reveal>
-          <div class="coleccion__escena" style="--c1:#4A6B4F;--c2:#EFE7DA;--c3:#A6423A">
-            <span class="coleccion__label">Colección territorio</span>
-            <div class="bolsa">
-              <div class="bolsa__etiqueta">
-                <span class="bolsa__marca" role="img" aria-label="VEREDA"></span>
-                <svg class="bolsa__dibujo" viewBox="0 0 100 92" aria-hidden="true"><path d="M8 86L34 46L50 68L66 42L92 86"/><path d="M40 86C45 81 47 75 49.4 68.6M60 86C55 81 53 75 50.6 68.6"/><path d="M50 68C50.6 52 49.4 36 50 22"/><path d="M50 22C44 18.5 38 20 33 25.5M50 22C56 18.5 62 20 67 25.5M50 22C46 15.5 41 13.5 36.5 14.5M50 22C54 15.5 59 13.5 63.5 14.5M50 22C50 16.5 51 12 52.6 8"/></svg>
-                <span class="bolsa__linea">Sevilla</span>
-              </div>
-              <span class="bolsa__peso">340 g</span>
-            </div>
-            <div class="coleccion__franja" aria-hidden="true"><span style="background:#4A6B4F"></span><span style="background:#EFE7DA"></span><span style="background:#A6423A"></span></div>
-          </div>
-          <h3>Colección <span>Sevilla</span></h3>
-          <p>La primera colección de territorio honra la finca de origen.</p>
-        </li>
-      </ul>
-      <a class="enlace-flecha" href="cafe.html#colecciones">Conoce las colecciones<svg class="flecha" aria-hidden="true"><use href="#i-flecha"/></svg></a>
-    </div>
-  </section>
-
   <!-- 4 · Favoritos: los platos con "destacado": true en data/menu.js -->
-  <section class="seccion" id="favoritos" aria-labelledby="fav-titulo">
+  <section class="seccion seccion--alterna" id="favoritos" aria-labelledby="fav-titulo">
     <div class="contenedor">
       <header class="seccion__cabeza" data-reveal>
         <p class="sobretitulo">Favoritos de la casa</p>
-        <h2 id="fav-titulo" data-palabras>Para pedir la primera vez.</h2>
+        <h2 id="fav-titulo">Para pedir la primera vez.</h2>
         <p class="seccion__intro">Lo que la casa recomienda si es tu primera visita.</p>
       </header>
       <ul class="favoritos carrusel" id="favoritos-lista" role="list"></ul>
@@ -420,7 +238,7 @@
   </section>
 
   <!-- 5 · La barra: cócteles y café con licor desde data/menu.js -->
-  <section class="seccion seccion--alterna" id="barra" aria-labelledby="barra-titulo">
+  <section class="seccion" id="barra" aria-labelledby="barra-titulo">
     <div class="contenedor barra-grid">
       <div class="barra__fotos" data-reveal>
         <img src="assets/img/mojito.jpg" alt="Mojito con hierbabuena y limón" width="760" height="570" loading="lazy" decoding="async">
@@ -429,7 +247,7 @@
       <div class="barra__texto">
         <header class="seccion__cabeza" data-reveal>
           <p class="sobretitulo">La barra</p>
-          <h2 id="barra-titulo" data-palabras>Del primer café al último brindis.</h2>
+          <h2 id="barra-titulo">Del primer café al último brindis.</h2>
           <p class="seccion__intro">Cócteles, café con licor, vino, sangría y cerveza.</p>
         </header>
         <div class="barra__listas" id="barra-listas"></div>
@@ -441,38 +259,32 @@
 
   <!-- 6 · Lo que te prometemos -->
   
-  <section class="seccion" id="promesas" aria-labelledby="promesas-titulo">
+  <section class="seccion seccion--alterna" id="promesas" aria-labelledby="promesas-titulo">
     <div class="contenedor promesas-grid">
-      <figure class="promesas__foto" data-reveal data-revelar>
+      <figure class="promesas__foto" data-reveal>
         <img src="assets/img/capuchino-con-licor.jpg" alt="Capuchino con licor en taza de vidrio, con una copita de licor al lado" width="760" height="570" loading="lazy" decoding="async">
       </figure>
       <div data-reveal>
-        <p class="sobretitulo">Encuentro</p>
+        <p class="sobretitulo">Nosotros</p>
         <h2 id="promesas-titulo">Lo que te prometemos.</h2>
         <ol class="promesas" role="list">
-          <li>Un café que acompaña sin robarse la mesa.</li>
-          <li>Nunca te vamos a apurar la mesa.</li>
-          <li>Origen honesto: lo que dice la bolsa es lo que hay en ella.</li>
           <li>Si vienes seguido, te vamos a saber el nombre.</li>
+          <li>Nunca te vamos a apurar la mesa.</li>
+          <li>Vas a saber qué estás pidiendo antes de pedirlo.</li>
+          <li>No tienes que creer en nada para que te traten bien.</li>
         </ol>
-        <a class="boton boton--secundario" href="nosotros.html">Conoce el origen<svg class="flecha" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        <a class="boton boton--secundario" href="nosotros.html">Conócenos<svg class="flecha" aria-hidden="true"><use href="#i-flecha"/></svg></a>
       </div>
     </div>
   </section>
 
   <!-- 7 · Visítanos -->
   
-  <section class="seccion seccion--alterna" id="visitanos" aria-labelledby="vis-titulo">
+  <section class="seccion" id="visitanos" aria-labelledby="vis-titulo">
     <div class="contenedor visitanos">
       <div class="visitanos__info" data-reveal>
         <p class="sobretitulo">Visítanos</p>
         <h2 id="vis-titulo">Te esperamos en la Calle 49.</h2>
-        <div class="hora" data-hora>
-          <svg class="hora__paisaje" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120V84L58 50L104 78L170 26L236 82L290 48L350 76L400 60V120"/><path d="M0 120V102L90 78L160 98L240 68L320 96L400 82"/></svg>
-          <span class="hora__astro" aria-hidden="true"></span>
-          <p class="hora__texto">En la Calle 49 son las <time>—</time></p>
-          <p class="hora__luz">Medellín</p>
-        </div>
         <p class="visitanos__direccion"><svg class="icono" aria-hidden="true"><use href="#i-pin"/></svg><span data-dato="direccion-completa"></span></p>
 
         <p class="estado pendiente" data-estado data-pendiente="horarios (aviso «Abierto ahora / Cerrado»)"></p>
@@ -511,19 +323,10 @@
 
   <!-- 10 · Contacto -->
   
-  <section class="seccion cta-final" id="contacto" aria-labelledby="cierre-titulo" data-camino="Encuentro">
-    <div class="sello" aria-hidden="true">
-      <svg viewBox="0 0 120 120">
-        <defs><path id="sello-cierre" d="M60 60m-47 0a47 47 0 1 1 94 0a47 47 0 1 1-94 0"/></defs>
-        <g class="sello__giro"><text class="sello__texto"><textPath href="#sello-cierre" textLength="292">Café de origen · Sevilla, Valle ·</textPath></text></g>
-        <circle cx="60" cy="60" r="35" fill="none" stroke="currentColor" stroke-width=".7" opacity=".45"/>
-        <g class="sello__centro" transform="translate(37 39) scale(.46)"><path d="M8 86L34 46L50 68L66 42L92 86"/><path d="M40 86C45 81 47 75 49.4 68.6M60 86C55 81 53 75 50.6 68.6"/><path d="M50 68C50.6 52 49.4 36 50 22"/><path d="M50 22C44 18.5 38 20 33 25.5M50 22C56 18.5 62 20 67 25.5M50 22C46 15.5 41 13.5 36.5 14.5M50 22C54 15.5 59 13.5 63.5 14.5M50 22C50 16.5 51 12 52.6 8"/></g>
-      </svg>
-    </div>
+  <section class="seccion seccion--superficie cta-final" id="contacto" aria-labelledby="cierre-titulo">
     <div class="contenedor" data-reveal>
-      <p class="sobretitulo sobretitulo--centro">Encuentro</p>
-      <h2 id="cierre-titulo" data-palabras>¿Nos sentamos a <em>conversar?</em></h2>
-      <p class="cta-final__texto">Escríbenos por WhatsApp. Aquí te esperamos, con café de origen y sin afán.</p>
+      <h2 id="cierre-titulo">¿Nos vemos en Conexión?</h2>
+      <p class="cta-final__texto">Escríbenos por WhatsApp. Te esperamos.</p>
       <div class="cta-final__botones">
         <a class="boton boton--primario boton--grande" href="contacto.html" data-wa="general" data-ubicacion="cta_final"><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg>Escribir por WhatsApp</a>
         <a class="boton boton--primario boton--grande boton--claro" href="index.html#favoritos" data-menu data-ubicacion="cta_final">Ver menú<svg class="flecha-ext" aria-hidden="true"><use href="#i-externo"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
@@ -533,21 +336,19 @@
 </main>
 
 <footer class="pie">
-  <canvas class="pie__topo" data-topo="#7C8C6E,#EFE7DA,#C88A4B" data-topo-alfa=".55" data-topo-escala="1.15" aria-hidden="true"></canvas>
   <div class="contenedor pie__centro">
     <a class="pie__marca" href="index.html">
-      <span class="pie__logo" aria-hidden="true"></span>
-      <span class="visually-hidden">Vereda</span>
+      <img class="pie__colibri" src="assets/brand/colibri.png" alt="" width="76" height="76" loading="lazy" decoding="async">
+      <span class="pie__nombre">Café Conexión</span>
     </a>
-    <p class="pie__frase">El origen se honra compartiéndolo.</p>
-    <p class="pie__lema">Café de origen · finca en Sevilla, Valle</p>
+    <p class="pie__frase">Hecho para encontrarnos.</p>
 
     <nav aria-label="Explorar">
       <ul class="pie__nav" role="list">
-        <li><a href="nosotros.html">Origen</a></li>
         <li><a href="cafe.html">Café</a></li>
         <li><a href="fit.html">Fit</a></li>
         <li><a href="talleres.html">Talleres</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="espacio.html">El espacio</a></li>
         <li><a href="index.html#favoritos" data-menu data-ubicacion="footer">Menú<svg class="flecha-ext" aria-hidden="true"><use href="#i-externo"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a></li>
         <li><a href="contacto.html">Contacto</a></li>
@@ -562,7 +363,7 @@
     <ul class="pie__redes pendiente" data-redes data-pendiente="redes: Instagram y TikTok del relanzamiento" role="list"></ul>
 
     <div class="pie__legal">
-      <p>© 2026 VEREDA <span class="pie__punto" aria-hidden="true">·</span> <span data-dato="direccion-completa">Medellín, Colombia</span></p>
+      <p>© 2026 Café Conexión <span class="pie__punto" aria-hidden="true">·</span> <span data-dato="direccion-completa">Medellín, Colombia</span></p>
       <details class="creditos">
         <summary>Créditos de las imágenes</summary>
         <div class="creditos__cuerpo">
@@ -572,7 +373,6 @@
       </details>
       <p class="pie__credito pendiente" data-credito data-pendiente="crédito de desarrollo (opcional)"></p>
     </div>
-    <p class="pie__gigante" aria-hidden="true">Vereda</p>
   </div>
 </footer>
 

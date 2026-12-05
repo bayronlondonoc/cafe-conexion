@@ -1,4 +1,4 @@
-/* VEREDA — carta digital
+/* Café Conexión — carta digital
    Sin frameworks, sin build. Los datos salen de data/menu.json (y data/menu.en.json).
    Nada de esto se toca para cambiar un precio: eso se edita en el JSON. */
 
@@ -31,7 +31,7 @@
       buscarLabel: 'Buscar en la carta',
       buscarPh: 'Buscar un plato o un ingrediente',
       verEspacio: 'El espacio',
-      heroLugar: 'Café de origen · Medellín',
+      heroLugar: 'Sector Estadio · Medellín',
       sinResultados: 'No encontramos nada con eso. Prueba con otra palabra.',
       resultados: 'Resultados',
       encontrados: n => n === 1 ? '1 producto' : n + ' productos',
@@ -49,7 +49,7 @@
       idiomaBtn: 'EN',
       idiomaAria: 'Switch to English',
       badges: { vegetariano: 'Vegetariano', vegano: 'Vegano', 'sin-gluten': 'Sin gluten', picante: 'Picante', 'de-la-casa': 'De la casa' },
-      fichaT: 'Nuestro café',
+      fichaT: 'El café de la casa',
       ficha: {
         origen: 'Origen', finca: 'Finca', variedad: 'Variedad',
         proceso: 'Proceso', altura: 'Altura', tueste: 'Tueste', notas: 'En taza'
@@ -60,7 +60,7 @@
       buscarLabel: 'Search the menu',
       buscarPh: 'Search a dish or an ingredient',
       verEspacio: 'The space',
-      heroLugar: 'Origin coffee · Medellín',
+      heroLugar: 'Estadio area · Medellín',
       sinResultados: 'Nothing matched that. Try another word.',
       resultados: 'Results',
       encontrados: n => n === 1 ? '1 item' : n + ' items',
@@ -556,7 +556,7 @@
     const b = $('#btn-idioma');
     b.textContent = t().idiomaBtn;
     b.setAttribute('aria-label', t().idiomaAria);
-    document.title = (S.lang === 'es' ? 'Carta · ' : 'Menu · ') + 'VEREDA';
+    document.title = (S.lang === 'es' ? 'Carta · ' : 'Menu · ') + 'Café Conexión';
     if (S.datos.config) {
       $('#tagline').textContent = S.datos.config.tagline || '';
       $('#pie-fecha').textContent = fechaLarga(S.datos.config.actualizado);

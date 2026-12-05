@@ -1,4 +1,4 @@
-/* VEREDA · talleres
+/* Café Conexión · talleres
    - talleres.html: el próximo taller en la cabecera, los próximos talleres, las sesiones con cita
      y los que ya pasaron.
    - Inicio: la sección «Próximos talleres».
@@ -88,7 +88,7 @@
     var datos = [
       sesion ? ['Duración', esc(t.duracion || '')] : ['Hora', esc(horario(t))],
       [sesion ? 'Con' : 'Orienta', quienOrienta(t)],
-      ['Lugar', (N.nombre || 'VEREDA') + (N.direccion ? ', ' + esc(N.direccion) : '')],
+      ['Lugar', 'Café Conexión' + (N.direccion ? ', ' + esc(N.direccion) : '')],
       t.incluye ? ['Incluye', esc(t.incluye)] : null,
       [esc(t.precio_nombre || 'Valor'), precio(t.precio)]
     ].filter(function (x) { return x && x[1]; });
@@ -151,7 +151,7 @@
           '@context': 'https://schema.org', '@type': 'Event', name: t.titulo, description: t.descripcion,
           startDate: t.fecha + 'T' + t.inicio + ':00-05:00', endDate: t.fin ? t.fecha + 'T' + t.fin + ':00-05:00' : undefined,
           eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', eventStatus: 'https://schema.org/EventScheduled',
-          location: { '@type': 'Place', name: N.nombre || 'VEREDA', address: { '@type': 'PostalAddress', streetAddress: N.direccion, addressLocality: N.ciudad, addressCountry: N.pais } },
+          location: { '@type': 'Place', name: 'Café Conexión', address: { '@type': 'PostalAddress', streetAddress: N.direccion, addressLocality: N.ciudad, addressCountry: N.pais } },
           offers: { '@type': 'Offer', price: t.precio, priceCurrency: 'COP', availability: t.agotado ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock' },
           image: new URL(t.cartel, w.location.href).href
         };
@@ -182,8 +182,8 @@
     var m = N.mensajes_whatsapp || {}, sesion = t.tipo === 'sesion';
     var plantilla = CC.plantilla || function (s) { return s; };
     return plantilla(m[sesion ? 'sesion' : 'taller'], {
-      saludo: t.whatsapp ? 'Hola.' : 'Hola, VEREDA.',
-      web: t.whatsapp ? 'la web de VEREDA' : 'su web',
+      saludo: t.whatsapp ? 'Hola.' : 'Hola, Café Conexión.',
+      web: t.whatsapp ? 'la web de Café Conexión' : 'su web',
       taller: t.titulo,
       cuando: t.fecha ? fechaLarga(t.fecha) + (t.inicio ? ' a las ' + hora(t.inicio) : '') : '',
       cupos: v.cupos, nombre: v.nombre,

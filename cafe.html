@@ -3,60 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>El café | VEREDA</title>
-<meta name="description" content="El café de VEREDA nace en una finca cerca de Sevilla, Valle del Cauca, a 1.750 msnm. Cinco métodos manuales, espresso, café frío y las colecciones RAÍZ, ORIGEN y Sevilla.">
+<title>Café de especialidad | Café Conexión</title>
+<meta name="description" content="Los cafés de Café Conexión: dos cafés colombianos, cinco métodos manuales (V60, Chemex, Origami, prensa francesa y sifón japonés), espresso, café frío y café con licor. Sector Estadio, Medellín.">
 <!-- Vista previa: la página no se indexa. Al pasar a producción se borra esta línea (README.md). -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#FAF7F1">
+<meta name="theme-color" content="#15100D">
 
 <meta property="og:locale" content="es_CO">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="VEREDA">
-<meta property="og:title" content="El café | VEREDA">
-<meta property="og:description" content="El café de VEREDA nace en una finca cerca de Sevilla, Valle del Cauca, a 1.750 msnm. Cinco métodos manuales, espresso, café frío y las colecciones RAÍZ, ORIGEN y Sevilla.">
+<meta property="og:site_name" content="Café Conexión">
+<meta property="og:title" content="Café de especialidad | Café Conexión">
+<meta property="og:description" content="Los cafés de Café Conexión: dos cafés colombianos, cinco métodos manuales (V60, Chemex, Origami, prensa francesa y sifón japonés), espresso, café frío y café con licor. Sector Estadio, Medellín.">
 <meta name="twitter:card" content="summary_large_image">
 
-<link rel="icon" href="assets/brand/favicon-32.png?v=20261204" sizes="32x32" type="image/png">
-<link rel="icon" href="assets/brand/favicon-192.png?v=20261204" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png?v=20261204">
+<link rel="icon" href="assets/brand/favicon-32.png?v=20261023" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/brand/favicon-192.png?v=20261023" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png?v=20261023">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,300..700;1,300..500&display=swap">
 
 <script>
-/* Antes de pintar: marca que hay JavaScript y prepara la transición entre páginas
-   (la nueva se abre en círculo desde donde se hizo clic). */
-(function (h, w) {
-  h.classList.add('js', 'vjs');
-  w.addEventListener('pagereveal', function (e) {
-    try {
-      var c = sessionStorage.getItem('vereda_vt');
-      sessionStorage.removeItem('vereda_vt');
-      if (!e.viewTransition || !c) return;
-      var p = c.split(',');
-      h.style.setProperty('--vt-x', p[0] + '%');
-      h.style.setProperty('--vt-y', p[1] + '%');
-    } catch (er) {}
-  });
-})(document.documentElement, window);
+document.documentElement.classList.add('js');
 </script>
 
-<link rel="stylesheet" href="css/tokens.css?v=20261204-1">
+<link rel="stylesheet" href="css/tokens.css?v=20261021-1">
 <link rel="stylesheet" href="css/styles.css?v=20261109-1">
-<link rel="stylesheet" href="css/vereda.css?v=20261204-2">
-<script type="speculationrules">
-{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/menu/*"}},{"not":{"selector_matches":"[target=_blank], [data-menu], [data-wa], [data-maps]"}}]},"eagerness":"moderate"}]}
-</script>
 
-<script src="data/site.js?v=20261204-1" defer></script>
+<script src="data/site.js?v=20261021-1" defer></script>
 <script src="data/menu.js?v=20261023-1" defer></script>
-<script src="data/cafe.js?v=20261204-1" defer></script>
+<script src="data/cafe.js?v=20261021-1" defer></script>
 <script src="data/creditos.js?v=20261023-2" defer></script>
-<script src="js/main.js?v=20261204-1" defer></script>
-<script src="js/cafe.js?v=20261204-1" defer></script>
+<script src="js/main.js?v=20261021-1" defer></script>
+<script src="js/cafe.js?v=20261021-1" defer></script>
 <script src="js/colibri-cacao.js?v=20261026-1" defer></script>
 <script src="js/colibri-scroll.js?v=20261026-2" defer></script>
-<script src="js/vereda.js?v=20261204-1" defer></script>
 </head>
 <body data-pagina="cafe">
 
@@ -80,13 +60,13 @@
 
 <header class="cabecera" id="cabecera">
   <div class="cabecera__inner contenedor">
-    <a class="marca" href="index.html"><span class="marca__logo" aria-hidden="true"></span><span class="visually-hidden">Vereda</span></a>
+    <a class="marca" href="index.html"><img class="marca__colibri" src="assets/brand/colibri.png" alt="" width="40" height="40" decoding="async"><span class="marca__texto">Café Conexión</span></a>
     <nav class="nav" aria-label="Principal">
       <ul class="nav__lista">
-        <li><a href="nosotros.html">Origen</a></li>
         <li class="nav__cafe"><a href="cafe.html" aria-current="page"><svg class="icono icono--grano" aria-hidden="true"><use href="#i-grano"/></svg>Café</a></li>
         <li class="nav__fit"><a href="fit.html"><svg class="icono icono--pesa" aria-hidden="true"><use href="#i-pesa"/></svg>Fit</a></li>
         <li class="nav__talleres"><a href="talleres.html"><svg class="icono icono--taller" aria-hidden="true"><use href="#i-taller"/></svg>Talleres</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="espacio.html">El espacio</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
@@ -103,10 +83,10 @@
   <nav aria-label="Menú del sitio">
     <ul class="menu-movil__lista">
       <li><a href="index.html">Inicio</a></li>
-      <li><a href="nosotros.html">Origen</a></li>
       <li class="menu-movil__cafe"><a href="cafe.html" aria-current="page"><svg class="icono icono--grano" aria-hidden="true"><use href="#i-grano"/></svg>Café</a></li>
       <li class="menu-movil__fit"><a href="fit.html"><svg class="icono icono--pesa" aria-hidden="true"><use href="#i-pesa"/></svg>Fit</a></li>
       <li class="menu-movil__talleres"><a href="talleres.html"><svg class="icono icono--taller" aria-hidden="true"><use href="#i-taller"/></svg>Talleres</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
       <li><a href="espacio.html">El espacio</a></li>
       <li><a href="contacto.html">Contacto</a></li>
     </ul>
@@ -128,9 +108,9 @@
 
     <div class="hero__contenido contenedor">
       <div class="hero__seq">
-        <p class="sobretitulo">Café de origen · Sevilla, Valle</p>
-        <h1 class="hero__titulo" id="hero-titulo">Todo empieza en la finca.</h1>
-        <p class="hero__sub">Café colombiano de origen, de una finca a 1.750 metros. Cinco métodos manuales, un espresso para cada gusto y bolsas para llevarte el territorio a casa.</p>
+        <p class="sobretitulo">Café de especialidad</p>
+        <h1 class="hero__titulo" id="hero-titulo">Todo empieza con un café.</h1>
+        <p class="hero__sub">Dos cafés colombianos, cinco métodos manuales y un espresso para cada gusto. Aquí te contamos de dónde viene y cómo lo preparamos.</p>
         <ul class="cifras" id="cafe-cifras" role="list"></ul>
       </div>
     </div>
@@ -140,13 +120,11 @@
     <div class="contenedor">
       <ul role="list">
         <li><a href="#cafes">Nuestros cafés</a></li>
-        <li><a href="#colecciones">Colecciones</a></li>
         <li><a href="#metodos">Métodos</a></li>
         <li><a href="#espresso">Espresso</a></li>
         <li><a href="#frio">Café frío</a></li>
         <li><a href="#licor">Con licor</a></li>
         <li><a href="#origen">Del grano a la taza</a></li>
-        <li><a href="#hospitalidad">Hospitalidad</a></li>
         <li><a href="#cata">Cómo probarlo</a></li>
         <li><a href="#regiones">Regiones</a></li>
         <li><a href="#glosario">Glosario</a></li>
@@ -159,90 +137,11 @@
     <div class="contenedor">
       <header class="seccion__cabeza" data-reveal>
         <p class="sobretitulo">Nuestros cafés</p>
-        <h2 id="cafes-titulo" data-palabras>Dos cafés, dos maneras de tomarlo.</h2>
-        <p class="seccion__intro">RAÍZ para el espresso y las bebidas con leche; ORIGEN para los métodos manuales. Los dos nacen en la finca de don José, cerca de Sevilla, Valle.</p>
+        <h2 id="cafes-titulo">Dos cafés, dos maneras de tomarlo.</h2>
+        <p class="seccion__intro">Uno para el espresso y las bebidas con leche; otro para los métodos manuales. Los dos son colombianos y cada uno tiene su ficha.</p>
       </header>
       <div class="cafes-grid" id="cafes-lista"></div>
-      <p class="consejo" data-reveal><strong>¿No sabes cuál pedir?</strong> Pide un espresso con RAÍZ y un V60 con ORIGEN, y pruébalos lado a lado.</p>
-    </div>
-  </section>
-
-
-  <!-- Colecciones: las bolsas de VEREDA (340 g, grano o molido), cada una con su paleta.
-       Se piden por WhatsApp (data/site.js → mensajes_whatsapp.colecciones). -->
-  <section class="seccion seccion--alterna" id="colecciones" aria-labelledby="colecciones-titulo" data-camino="Colección">
-    <div class="contenedor">
-      <header class="seccion__cabeza" data-reveal>
-        <p class="sobretitulo">Colección</p>
-        <h2 id="colecciones-titulo" data-palabras>Un territorio de Colombia en tu mesa.</h2>
-        <p class="seccion__intro">Cada bolsa de 340 g, en grano o molido, es una pieza de colección que narra un territorio. Para tu casa, para regalar o para tu hotel.</p>
-      </header>
-      <ol class="colecciones" role="list">
-        <li class="coleccion" data-reveal>
-          <div class="coleccion__escena" style="--c1:#2E4B3A;--c2:#EFE7DA;--c3:#C88A4B">
-            <span class="coleccion__label">Línea permanente</span>
-            <div class="bolsa">
-              <div class="bolsa__etiqueta">
-                <span class="bolsa__marca" role="img" aria-label="VEREDA"></span>
-                <svg class="bolsa__dibujo" viewBox="0 0 100 92" aria-hidden="true"><path d="M8 86L34 46L50 68L66 42L92 86"/><path d="M40 86C45 81 47 75 49.4 68.6M60 86C55 81 53 75 50.6 68.6"/><path d="M50 68C50.6 52 49.4 36 50 22"/><path d="M50 22C44 18.5 38 20 33 25.5M50 22C56 18.5 62 20 67 25.5M50 22C46 15.5 41 13.5 36.5 14.5M50 22C54 15.5 59 13.5 63.5 14.5M50 22C50 16.5 51 12 52.6 8"/></svg>
-                <span class="bolsa__linea">Raíz</span>
-              </div>
-              <span class="bolsa__peso">340 g</span>
-            </div>
-            <div class="coleccion__franja" aria-hidden="true"><span style="background:#2E4B3A"></span><span style="background:#EFE7DA"></span><span style="background:#C88A4B"></span></div>
-          </div>
-          <div class="coleccion__texto">
-            <p class="sobretitulo">Línea permanente</p>
-            <h3>VEREDA · <span>RAÍZ</span></h3>
-            <p>El café que sostiene las conversaciones importantes. Lleva la paleta de la casa.</p>
-            <ul class="paleta" role="list"><li><i style="background:#2E4B3A"></i>Verde Palma</li><li><i style="background:#EFE7DA"></i>Arena</li><li><i style="background:#C88A4B"></i>Panela</li></ul>
-          </div>
-        </li>
-        <li class="coleccion" data-reveal>
-          <div class="coleccion__escena" style="--c1:#1F1D1A;--c2:#C9A227;--c3:#1F1D1A">
-            <span class="coleccion__label">Lotes numerados</span>
-            <div class="bolsa">
-              <div class="bolsa__etiqueta">
-                <span class="bolsa__marca" role="img" aria-label="VEREDA"></span>
-                <svg class="bolsa__dibujo" viewBox="0 0 100 92" aria-hidden="true"><path d="M8 86L34 46L50 68L66 42L92 86"/><path d="M40 86C45 81 47 75 49.4 68.6M60 86C55 81 53 75 50.6 68.6"/><path d="M50 68C50.6 52 49.4 36 50 22"/><path d="M50 22C44 18.5 38 20 33 25.5M50 22C56 18.5 62 20 67 25.5M50 22C46 15.5 41 13.5 36.5 14.5M50 22C54 15.5 59 13.5 63.5 14.5M50 22C50 16.5 51 12 52.6 8"/></svg>
-                <span class="bolsa__linea">Origen</span>
-              </div>
-              <span class="bolsa__peso">340 g</span>
-            </div>
-            <div class="coleccion__franja" aria-hidden="true"><span style="background:#1F1D1A"></span><span style="background:#C9A227"></span><span style="background:#1F1D1A"></span></div>
-          </div>
-          <div class="coleccion__texto">
-            <p class="sobretitulo">Lotes limitados</p>
-            <h3>VEREDA · <span>ORIGEN</span></h3>
-            <p>Lotes limitados y numerados: un origen que se descubre. Una paleta más profunda, con dorado suave.</p>
-            <ul class="paleta" role="list"><li><i style="background:#1F1D1A"></i>Tinta Cálida</li><li><i style="background:#6B4A35"></i>Café Tierra</li><li><i style="background:#C9A227"></i>Dorado Cosecha</li></ul>
-          </div>
-        </li>
-        <li class="coleccion" data-reveal>
-          <div class="coleccion__escena" style="--c1:#4A6B4F;--c2:#EFE7DA;--c3:#A6423A">
-            <span class="coleccion__label">Colección territorio</span>
-            <div class="bolsa">
-              <div class="bolsa__etiqueta">
-                <span class="bolsa__marca" role="img" aria-label="VEREDA"></span>
-                <svg class="bolsa__dibujo" viewBox="0 0 100 92" aria-hidden="true"><path d="M8 86L34 46L50 68L66 42L92 86"/><path d="M40 86C45 81 47 75 49.4 68.6M60 86C55 81 53 75 50.6 68.6"/><path d="M50 68C50.6 52 49.4 36 50 22"/><path d="M50 22C44 18.5 38 20 33 25.5M50 22C56 18.5 62 20 67 25.5M50 22C46 15.5 41 13.5 36.5 14.5M50 22C54 15.5 59 13.5 63.5 14.5M50 22C50 16.5 51 12 52.6 8"/></svg>
-                <span class="bolsa__linea">Sevilla</span>
-              </div>
-              <span class="bolsa__peso">340 g</span>
-            </div>
-            <div class="coleccion__franja" aria-hidden="true"><span style="background:#4A6B4F"></span><span style="background:#EFE7DA"></span><span style="background:#A6423A"></span></div>
-          </div>
-          <div class="coleccion__texto">
-            <p class="sobretitulo">Sistema Territorio</p>
-            <h3>Colección <span>Sevilla</span></h3>
-            <p>Cada colección narra un territorio de Colombia con su ilustración y su paleta. Sevilla, la primera, honra la finca de origen.</p>
-            <ul class="paleta" role="list"><li><i style="background:#4A6B4F"></i>Verde Cafetal</li><li><i style="background:#A6423A"></i>Cereza de Café</li><li><i style="background:#EFE7DA"></i>Arena</li></ul>
-          </div>
-        </li>
-      </ol>
-      <div class="seccion__pie">
-        <a class="boton boton--primario boton--grande" href="contacto.html" data-wa="colecciones" data-ubicacion="colecciones"><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg>Pedir por WhatsApp</a>
-      </div>
-      <p class="seccion__nota pendiente" data-pendiente="confirmar qué bolsas están a la venta hoy, su precio y si hay envíos">Bolsas de 340 g, en grano o molido.</p>
+      <p class="consejo" data-reveal><strong>¿No sabes cuál pedir?</strong> Pide un espresso con el café de la casa y un V60 con el de origen, y pruébalos lado a lado.</p>
     </div>
   </section>
 
@@ -359,7 +258,7 @@
         <ol class="recorrido" role="list">
           <li class="paso" data-reveal>
             <h3 class="paso__titulo">Cultivo</h3>
-            <p>En Colombia, el café crece en las montañas, entre 1.200 y 2.200 metros de altura. La finca de don José está a 1.750. Una planta tarda unos tres años en dar su primera cosecha.</p>
+            <p>En Colombia, el café crece en las montañas, entre 1.200 y 2.200 metros de altura. Una planta tarda unos tres años en dar su primera cosecha.</p>
           </li>
           <li class="paso" data-reveal>
             <h3 class="paso__titulo">Cosecha</h3>
@@ -375,11 +274,11 @@
           </li>
           <li class="paso" data-reveal>
             <h3 class="paso__titulo">Tueste</h3>
-            <p>La tostión es nuestra. En la tostadora, el grano verde cambia de color, de aroma y de sabor: el punto justo saca el dulzor sin tapar el origen.</p>
+            <p>En la tostadora, el grano verde cambia de color, de aroma y de sabor. Un tueste medio saca el dulzor sin tapar el origen.</p>
           </li>
           <li class="paso" data-reveal>
             <h3 class="paso__titulo">Molienda</h3>
-            <p>Lo ideal es molerlo justo antes de prepararlo: molido, pierde aroma rápido. Cada método pide su propia molienda. La molienda y el empaque también los hacemos nosotros.</p>
+            <p>Lo ideal es molerlo justo antes de prepararlo: molido, pierde aroma rápido. Cada método pide su propia molienda.</p>
           </li>
           <li class="paso" data-reveal>
             <h3 class="paso__titulo">Preparación</h3>
@@ -391,28 +290,6 @@
           </li>
         </ol>
       </div>
-    </div>
-  </section>
-
-
-  <!-- Hospitalidad: hoteles boutique, Airbnbs, retail selecto y regalos de empresa (B2B). -->
-  <section class="seccion" id="hospitalidad" aria-labelledby="hospitalidad-titulo" data-camino="Hospitalidad">
-    <div class="contenedor hospitalidad">
-      <div data-reveal>
-        <p class="sobretitulo">Hospitalidad</p>
-        <h2 id="hospitalidad-titulo" data-palabras>Café de origen para tus huéspedes.</h2>
-        <p class="seccion__intro">Para hoteles boutique, Airbnbs y regalos de empresa: un café con historia real, en bolsas que narran un territorio.</p>
-        <ul class="hospitalidad__lista" role="list">
-          <li>Hoteles boutique y Airbnbs: el café de la habitación o del desayuno.</li>
-          <li>Regalos de empresa: bolsas de colección para clientes y equipos.</li>
-          <li>Tiendas que eligen con cuidado lo que ofrecen.</li>
-        </ul>
-        <a class="boton boton--primario" href="contacto.html" data-wa="hospitalidad" data-ubicacion="hospitalidad"><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg>Escríbenos por WhatsApp</a>
-      </div>
-      <figure class="hospitalidad__saludo" data-reveal>
-        <p class="sobretitulo">Así te recibimos</p>
-        <blockquote>«Hola, bienvenido a VEREDA. Este café nace en una finca cerca de Sevilla, Valle del Cauca, y está hecho para acompañar buenas conversaciones. Cuéntanos: ¿es para ti, para regalar o para tu hotel o espacio?»</blockquote>
-      </figure>
     </div>
   </section>
 
@@ -443,12 +320,11 @@
         <p class="seccion__intro">El suelo, la altura y la lluvia cambian el sabor. Estas son algunas de las regiones cafeteras más conocidas del país.</p>
       </header>
       <ul class="regiones" id="regiones-lista" role="list">
-        <li data-region="Valle del Cauca" data-reveal><h3>Valle del Cauca</h3><p>Café de cordillera, en las montañas que rodean el valle. Cerca de Sevilla, a 1.750 metros, está la finca de don José.</p></li>
         <li data-region="Huila" data-reveal><h3>Huila</h3><p>Dulce y equilibrado, con acidez brillante y notas de fruta y panela. Es de las regiones con más premios de calidad del país.</p></li>
         <li data-region="Nariño" data-reveal><h3>Nariño</h3><p>Cafés de mucha altura, cerca de la línea ecuatorial: acidez alta, cuerpo ligero y notas cítricas y florales.</p></li>
         <li data-region="Cauca" data-reveal><h3>Cauca</h3><p>Entre volcanes y montañas: tazas dulces y florales, de acidez media a alta.</p></li>
         <li data-region="Tolima" data-reveal><h3>Tolima</h3><p>Tazas balanceadas, con notas de frutos rojos, caramelo y chocolate.</p></li>
-        <li data-region="Antioquia" data-reveal><h3>Antioquia</h3><p>Donde está nuestra mesa. Cafés de cuerpo medio y dulces, con notas de chocolate y nuez.</p></li>
+        <li data-region="Antioquia" data-reveal><h3>Antioquia</h3><p>Nuestra tierra. Cafés de cuerpo medio y dulces, con notas de chocolate y nuez.</p></li>
         <li data-region="Sierra Nevada" data-reveal><h3>Sierra Nevada</h3><p>Café de sombra en la Sierra Nevada de Santa Marta: suave, de cuerpo medio, con notas de nuez y cacao.</p></li>
       </ul>
     </div>
@@ -459,7 +335,7 @@
     <div class="contenedor">
       <header class="seccion__cabeza" data-reveal>
         <p class="sobretitulo">Glosario</p>
-        <h2 id="glosario-titulo">Las palabras del café, en simple.</h2>
+        <h2 id="glosario-titulo">Palabras de barra.</h2>
         <p class="seccion__intro">Lo que significan las palabras que vas a ver en la carta y en las fichas de nuestros cafés.</p>
       </header>
       <dl class="glosario">
@@ -485,7 +361,7 @@
       <img src="assets/img/cafe-taza-manos.jpg" alt="Dos manos sostienen una taza de café con arte latte" width="960" height="640" loading="lazy" decoding="async">
     </div>
     <div class="contenedor banda__contenido" data-reveal>
-      <h2 class="banda__titulo" id="cierre-titulo" data-palabras>¿Qué café te preparamos hoy?</h2>
+      <h2 class="banda__titulo" id="cierre-titulo">¿Qué café te preparamos hoy?</h2>
       <p class="banda__texto">Mira la carta completa o escríbenos: te ayudamos a escoger.</p>
       <div class="cta-final__botones">
         <a class="boton boton--primario boton--grande" href="index.html#favoritos" data-menu data-ubicacion="cta_cafe">Ver menú<svg class="flecha-ext" aria-hidden="true"><use href="#i-externo"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a>
@@ -496,21 +372,19 @@
 </main>
 
 <footer class="pie">
-  <canvas class="pie__topo" data-topo="#7C8C6E,#EFE7DA,#C88A4B" data-topo-alfa=".55" data-topo-escala="1.15" aria-hidden="true"></canvas>
   <div class="contenedor pie__centro">
     <a class="pie__marca" href="index.html">
-      <span class="pie__logo" aria-hidden="true"></span>
-      <span class="visually-hidden">Vereda</span>
+      <img class="pie__colibri" src="assets/brand/colibri.png" alt="" width="76" height="76" loading="lazy" decoding="async">
+      <span class="pie__nombre">Café Conexión</span>
     </a>
-    <p class="pie__frase">El origen se honra compartiéndolo.</p>
-    <p class="pie__lema">Café de origen · finca en Sevilla, Valle</p>
+    <p class="pie__frase">Hecho para encontrarnos.</p>
 
     <nav aria-label="Explorar">
       <ul class="pie__nav" role="list">
-        <li><a href="nosotros.html">Origen</a></li>
         <li><a href="cafe.html">Café</a></li>
         <li><a href="fit.html">Fit</a></li>
         <li><a href="talleres.html">Talleres</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="espacio.html">El espacio</a></li>
         <li><a href="index.html#favoritos" data-menu data-ubicacion="footer">Menú<svg class="flecha-ext" aria-hidden="true"><use href="#i-externo"/></svg><span class="visually-hidden"> (se abre en otra pestaña)</span></a></li>
         <li><a href="contacto.html">Contacto</a></li>
@@ -525,7 +399,7 @@
     <ul class="pie__redes pendiente" data-redes data-pendiente="redes: Instagram y TikTok del relanzamiento" role="list"></ul>
 
     <div class="pie__legal">
-      <p>© 2026 VEREDA <span class="pie__punto" aria-hidden="true">·</span> <span data-dato="direccion-completa">Medellín, Colombia</span></p>
+      <p>© 2026 Café Conexión <span class="pie__punto" aria-hidden="true">·</span> <span data-dato="direccion-completa">Medellín, Colombia</span></p>
       <details class="creditos">
         <summary>Créditos de las imágenes</summary>
         <div class="creditos__cuerpo">
@@ -535,7 +409,6 @@
       </details>
       <p class="pie__credito pendiente" data-credito data-pendiente="crédito de desarrollo (opcional)"></p>
     </div>
-    <p class="pie__gigante" aria-hidden="true">Vereda</p>
   </div>
 </footer>
 

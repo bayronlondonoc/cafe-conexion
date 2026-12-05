@@ -1,4 +1,4 @@
-/* VEREDA · créditos de las imágenes
+/* Café Conexión · créditos de las imágenes
    Fotos provisionales de bancos libres: no son del local y se reemplazan por fotos propias.
    Todas permiten uso comercial; las CC BY y CC BY-SA exigen dar crédito al autor mientras estén
    publicadas. Se recortaron y comprimieron para la web. Esta lista se muestra en el footer. */
