@@ -1,0 +1,625 @@
+{
+  "_about": "English translations only. Prices, badges, modifiers, destacado and agotado live ONLY in menu.json — never here. Anything missing from this file falls back to Spanish automatically.",
+  "config": {
+    "tagline": "El origen se honra compartiéndolo."
+  },
+  "espacio": {
+    "direccion": "Cl. 49 #78a-21, Estadio area, Medellín"
+  },
+  "categorias": {
+    "calientes": {
+      "nombre": "Hot drinks",
+      "nota": "With almond milk: +$3.000"
+    },
+    "infusiones-y-matcha": {
+      "nombre": "Infusions and matcha",
+      "nota": "With almond milk: +$3.000"
+    },
+    "frias": {
+      "nombre": "Cold drinks",
+      "nota": "With almond milk: +$3.000"
+    },
+    "smoothies": {
+      "nombre": "Smoothies"
+    },
+    "limonadas": {
+      "nombre": "Lemonades"
+    },
+    "jugos-y-gaseosas": {
+      "nombre": "Juices, water and sodas"
+    },
+    "cervezas-y-vino": {
+      "nombre": "Beer and wine",
+      "nota": "Any beer as a michelada: +$3.000"
+    },
+    "cocteles": {
+      "nombre": "Cocktails"
+    },
+    "para-compartir": {
+      "nombre": "To share"
+    },
+    "brunch": {
+      "nombre": "Brunch"
+    },
+    "platos-fuertes": {
+      "nombre": "Main dishes"
+    },
+    "pizzas": {
+      "nombre": "Pizzas",
+      "nota": "Personal size, sourdough"
+    },
+    "hojaldrados": {
+      "nombre": "Puff pastries"
+    },
+    "gustos-dulces": {
+      "nombre": "Sweet treats"
+    }
+  },
+  "opciones": {
+    "sabor-frutos": {
+      "titulo": "Choose the flavour",
+      "items": [
+        "Red berries",
+        "Green fruits",
+        "Yellow fruits",
+        "Hibiscus flower"
+      ]
+    },
+    "mezcla-ancestral": {
+      "titulo": "Choose the blend",
+      "items": [
+        "Jardín Mágico",
+        "Alma Verde",
+        "Danza Frutal",
+        "Bosque Sagrado"
+      ]
+    },
+    "sabor-cold-brew": {
+      "titulo": "Choose the flavour",
+      "items": [
+        "Orange",
+        "Lemon",
+        "Guandolo"
+      ]
+    },
+    "sabor-malteada": {
+      "titulo": "Choose the flavour",
+      "items": [
+        "Oreo",
+        "Coffee",
+        "Cosette",
+        "Malt and Milo",
+        "Nutella",
+        "Red berries",
+        "Arequipe"
+      ]
+    },
+    "sabor-soda": {
+      "titulo": "Choose the flavour",
+      "items": [
+        "Yellow fruits",
+        "Red berries",
+        "Watermelon and kiwi",
+        "Lychee",
+        "Green mango"
+      ]
+    },
+    "tipo-artesanal": {
+      "titulo": "Choose the beer",
+      "items": [
+        "Stout",
+        "Amber Ale",
+        "Blond Ale",
+        "Hazy IPA",
+        "Seasonal",
+        "Cannabeer"
+      ]
+    },
+    "vino-sangria": {
+      "titulo": "Choose the wine",
+      "items": [
+        "Red wine",
+        "Rosé wine"
+      ]
+    },
+    "toppings-2": {
+      "titulo": "Choose 2 toppings",
+      "items": [
+        "Hogao",
+        "Corn",
+        "Cheese",
+        "Mozzarella",
+        "Ham",
+        "Bacon",
+        "Spinach",
+        "Broccoli"
+      ]
+    },
+    "toppings-3": {
+      "titulo": "Choose 3 toppings",
+      "items": [
+        "Hogao",
+        "Corn",
+        "Cheese",
+        "Mozzarella",
+        "Ham",
+        "Bacon",
+        "Spinach",
+        "Broccoli"
+      ]
+    },
+    "acompanante": {
+      "titulo": "On the side",
+      "items": [
+        "Arepa",
+        "Sourdough bread"
+      ]
+    },
+    "huevos-americano": {
+      "titulo": "The eggs",
+      "items": [
+        "Baked",
+        "Scrambled"
+      ]
+    },
+    "pan-cubano": {
+      "titulo": "Choose the bread",
+      "items": [
+        "Cuban bread",
+        "Baguette"
+      ]
+    },
+    "pasta-tipo": {
+      "titulo": "Choose the pasta",
+      "items": [
+        "Spaghetti",
+        "Penne"
+      ]
+    },
+    "pasta-salsa": {
+      "titulo": "Choose the sauce",
+      "items": [
+        "Homemade Neapolitan",
+        "Creamy Alfredo",
+        "Basil pesto"
+      ]
+    },
+    "pasta-proteina": {
+      "titulo": "Choose the protein",
+      "items": [
+        "Grilled chicken",
+        "Salmon"
+      ]
+    },
+    "salsa-waffle": {
+      "titulo": "Choose the sauce",
+      "items": [
+        "Chocolate",
+        "Arequipe",
+        "Red berries"
+      ]
+    }
+  },
+  "productos": {
+    "cal-01": {
+      "nombre": "Tinto",
+      "descripcion": "Colombian filter coffee, served black."
+    },
+    "cal-02": {
+      "nombre": "Espresso",
+      "descripcion": "A single shot of concentrated coffee, extracted under pressure."
+    },
+    "cal-03": {
+      "nombre": "Americano",
+      "descripcion": "Espresso with hot water. Softer and longer."
+    },
+    "cal-04": {
+      "nombre": "Periquito / Cortado",
+      "descripcion": "Coffee with a dash of milk."
+    },
+    "cal-05": {
+      "nombre": "Macchiato",
+      "descripcion": "Espresso marked with milk foam."
+    },
+    "cal-06": {
+      "nombre": "Latte",
+      "descripcion": "Espresso with steamed milk and a thin layer of foam."
+    },
+    "cal-07": {
+      "nombre": "Cappuccino",
+      "descripcion": "Espresso with steamed milk and dense foam."
+    },
+    "cal-08": {
+      "nombre": "Mocha",
+      "descripcion": "Espresso with chocolate and steamed milk."
+    },
+    "cal-09": {
+      "nombre": "Café bombón",
+      "descripcion": "Espresso over condensed milk, in two layers."
+    },
+    "cal-10": {
+      "nombre": "Hot chocolate (water)"
+    },
+    "cal-11": {
+      "nombre": "Hot chocolate (milk)"
+    },
+    "cal-12": {
+      "nombre": "Milo",
+      "descripcion": "Milo with hot milk."
+    },
+    "cal-13": {
+      "nombre": "Chocolate Conexión"
+    },
+    "cal-14": {
+      "nombre": "Cappuccino Conexión"
+    },
+    "cal-15": {
+      "nombre": "Cappuccino with liqueur",
+      "descripcion": "Cappuccino with a touch of liqueur."
+    },
+    "cal-16": {
+      "nombre": "Carajillo",
+      "descripcion": "Espresso with liquor."
+    },
+    "cal-17": {
+      "nombre": "Irish coffee",
+      "descripcion": "Coffee with whiskey, sugar and cream."
+    },
+    "inf-01": {
+      "nombre": "Dried fruit infusion",
+      "descripcion": "An infusion of dried fruits."
+    },
+    "inf-02": {
+      "nombre": "Ancestral infusions",
+      "descripcion": "Jardín Mágico: strawberry, blackberry, mortiño, rose petals and mint. Alma Verde: guava, green apple, pear and cardamom. Danza Frutal: tree tomato, pineapple, mango, goldenberry, papaya, lemongrass and hibiscus. Bosque Sagrado: blackberry, strawberry, grape skin, blueberries, mint, hibiscus and lemon verbena."
+    },
+    "inf-03": {
+      "nombre": "Golden milk (milk)",
+      "descripcion": "Turmeric and spices in hot milk."
+    },
+    "inf-04": {
+      "nombre": "Golden milk (water)",
+      "descripcion": "Turmeric and spices in hot water."
+    },
+    "inf-05": {
+      "nombre": "Golden milk (orange)",
+      "descripcion": "Turmeric and spices in orange juice."
+    },
+    "inf-06": {
+      "nombre": "Matcha latte",
+      "descripcion": "Matcha with steamed milk."
+    },
+    "inf-07": {
+      "nombre": "Matcha tea",
+      "descripcion": "Matcha whisked in water."
+    },
+    "inf-08": {
+      "nombre": "Matcha frappé Conexión",
+      "descripcion": "Matcha blended with ice."
+    },
+    "inf-09": {
+      "nombre": "Matcha with red berry jam"
+    },
+    "inf-10": {
+      "nombre": "Cinnamon, clove and anise"
+    },
+    "inf-11": {
+      "nombre": "Turmeric and ginger",
+      "descripcion": "With pepper, garlic, lemon, honey and panela."
+    },
+    "inf-12": {
+      "nombre": "Chamomile, calendula and honey"
+    },
+    "fri-01": {
+      "nombre": "Iced americano",
+      "descripcion": "Espresso with cold water and ice."
+    },
+    "fri-02": {
+      "nombre": "Iced latte",
+      "descripcion": "Espresso with cold milk and ice."
+    },
+    "fri-03": {
+      "nombre": "Iced cappuccino",
+      "descripcion": "Espresso, cold milk and foam over ice."
+    },
+    "fri-04": {
+      "nombre": "Classic cold brew",
+      "descripcion": "Coarse-ground coffee steeped cold for 24 hours."
+    },
+    "fri-05": {
+      "nombre": "Flavoured cold brew",
+      "descripcion": "With orange, lemon or guandolo (panela water)."
+    },
+    "fri-06": {
+      "nombre": "Classic affogato",
+      "descripcion": "Vanilla ice cream and espresso."
+    },
+    "fri-07": {
+      "nombre": "Affogato Conexión",
+      "descripcion": "Vanilla ice cream, Nutella and peanuts."
+    },
+    "fri-08": {
+      "nombre": "Coffee frappé",
+      "descripcion": "Coffee blended with ice."
+    },
+    "fri-09": {
+      "nombre": "Mocha frappé",
+      "descripcion": "Coffee and chocolate blended with ice."
+    },
+    "fri-10": {
+      "nombre": "Frappé with liqueur",
+      "descripcion": "Coffee blended with ice and liqueur."
+    },
+    "fri-11": {
+      "nombre": "Frappé Conexión",
+      "descripcion": "Coffee frappé with homemade red berry jam."
+    },
+    "fri-12": {
+      "nombre": "Milk caramel latte",
+      "descripcion": "Espresso, milk and caramel over ice."
+    },
+    "fri-13": {
+      "nombre": "Iced mocha",
+      "descripcion": "Espresso, chocolate and milk over ice."
+    },
+    "fri-14": {
+      "nombre": "Milkshake",
+      "descripcion": "Ice cream and milk, blended."
+    },
+    "fri-15": {
+      "nombre": "Coffee lemonade",
+      "descripcion": "Espresso with lemon juice and panela, served cold."
+    },
+    "fri-16": {
+      "nombre": "Orange coffee",
+      "descripcion": "Espresso with orange juice over ice."
+    },
+    "fri-17": {
+      "nombre": "Flavoured soda",
+      "descripcion": "Fruit-flavoured soda."
+    },
+    "smo-01": {
+      "nombre": "Strawberry and banana"
+    },
+    "smo-02": {
+      "nombre": "Maracumango",
+      "descripcion": "Passion fruit and mango."
+    },
+    "smo-03": {
+      "nombre": "Piña colada"
+    },
+    "smo-04": {
+      "nombre": "Avocado"
+    },
+    "lim-01": {
+      "nombre": "Classic lemonade",
+      "descripcion": "Lime, water and sugar."
+    },
+    "lim-02": {
+      "nombre": "Coconut lemonade",
+      "descripcion": "Lime, coconut milk and ice."
+    },
+    "lim-03": {
+      "nombre": "Cherry lemonade"
+    },
+    "lim-04": {
+      "nombre": "Mint lemonade"
+    },
+    "lim-05": {
+      "nombre": "Lychee lemonade"
+    },
+    "jug-01": {
+      "nombre": "Fresh juice (water)"
+    },
+    "jug-02": {
+      "nombre": "Fresh juice (milk)"
+    },
+    "jug-03": {
+      "nombre": "Bottled water",
+      "descripcion": "Sparkling or still."
+    },
+    "jug-04": {
+      "nombre": "Bretaña",
+      "descripcion": "Club soda."
+    },
+    "jug-05": {
+      "nombre": "Soft drink",
+      "descripcion": "350 ml bottle."
+    },
+    "cer-01": {
+      "nombre": "Local beer"
+    },
+    "cer-02": {
+      "nombre": "Premium local beer"
+    },
+    "cer-03": {
+      "nombre": "Imported beer"
+    },
+    "cer-04": {
+      "nombre": "Craft beer",
+      "descripcion": "Stout, Amber Ale, Blond Ale, Hazy IPA, seasonal or Cannabeer."
+    },
+    "cer-05": {
+      "nombre": "Sangria, single serving",
+      "descripcion": "Red or rosé wine."
+    },
+    "cer-06": {
+      "nombre": "Sangria pitcher",
+      "descripcion": "Serves four. Red or rosé wine."
+    },
+    "cer-07": {
+      "nombre": "Glass of wine (chilled)"
+    },
+    "cer-08": {
+      "nombre": "Mulled wine"
+    },
+    "coc-01": {
+      "nombre": "Bacardí cocktail",
+      "descripcion": "White rum, lime juice, grenadine and ice."
+    },
+    "coc-02": {
+      "nombre": "Espresso martini",
+      "descripcion": "Vodka, coffee liqueur, coffee and ice."
+    },
+    "coc-03": {
+      "nombre": "Margarita Conexión",
+      "descripcion": "Tamarind Smirnoff, triple sec, lime juice, tamarind, salt and ice."
+    },
+    "coc-04": {
+      "nombre": "Margarita",
+      "descripcion": "Tequila, triple sec, lime juice, salt and ice."
+    },
+    "coc-05": {
+      "nombre": "Baileys pasión",
+      "descripcion": "Baileys, coconut rum, amaretto and ice."
+    },
+    "coc-06": {
+      "nombre": "Mojito",
+      "descripcion": "White rum, mint, lime juice, sugar and soda."
+    },
+    "coc-07": {
+      "nombre": "Piña colada",
+      "descripcion": "Pineapple, coconut, lime, condensed milk and cream."
+    },
+    "com-01": {
+      "nombre": "Patacones",
+      "descripcion": "Five fried plantain rounds with shredded beef, guacamole and hogao."
+    },
+    "com-02": {
+      "nombre": "Nachos",
+      "descripcion": "Guacamole, sour cream, pico de gallo and shredded beef."
+    },
+    "com-03": {
+      "nombre": "Loaded fries",
+      "descripcion": "With shredded beef, guacamole and pico de gallo."
+    },
+    "com-04": {
+      "nombre": "Paisa sharing platter",
+      "descripcion": "Chorizo, pork crackling, mini empanadas and fried plantain."
+    },
+    "com-05": {
+      "nombre": "Pan de origen",
+      "descripcion": "Six pieces of sourdough bread with cream cheese, roasted tomato and balsamic reduction."
+    },
+    "com-06": {
+      "nombre": "Buñuelos",
+      "descripcion": "Creole potato and shredded chicken fritters, with BBQ and homemade garlic sauce."
+    },
+    "com-07": {
+      "nombre": "Pork crackling ceviche",
+      "descripcion": "150 g pork crackling, onion, fried plantain, bell pepper and cilantro."
+    },
+    "bru-01": {
+      "nombre": "Eggs your way",
+      "descripcion": "Eggs with two toppings, arepa or sourdough bread, and fruit of the day."
+    },
+    "bru-02": {
+      "nombre": "American breakfast",
+      "descripcion": "Two pancakes, bacon, baked or scrambled eggs and maple syrup."
+    },
+    "bru-03": {
+      "nombre": "Avocado toast",
+      "descripcion": "Sourdough bread, mashed avocado, eggs, bacon and leek."
+    },
+    "bru-04": {
+      "nombre": "Yogurt bowl",
+      "descripcion": "Greek yogurt, granola, blueberries and strawberry, with honey."
+    },
+    "bru-05": {
+      "nombre": "Omelette",
+      "descripcion": "With three toppings, avocado and sourdough bread or arepa."
+    },
+    "bru-06": {
+      "nombre": "French toast Conexión",
+      "descripcion": "Sourdough soaked in a tiramisu mix: chocolate, specialty coffee and cream."
+    },
+    "bru-07": {
+      "nombre": "Toast Conexión",
+      "descripcion": "Roasted tomatoes, buffalo cheese, poached eggs, pesto and bacon."
+    },
+    "bru-08": {
+      "nombre": "Neapolitan baked eggs",
+      "descripcion": "Neapolitan sauce, baked eggs, sourdough bread and parmesan."
+    },
+    "bru-09": {
+      "nombre": "Pan de yuca waffle",
+      "descripcion": "With avocado and eggs."
+    },
+    "pla-01": {
+      "nombre": "Pork rib burger",
+      "descripcion": "150 g pork rib slow-cooked for 8 hours in a sweet BBQ reduction, with lettuce, tomato, caramelized onion and house sauce."
+    },
+    "pla-02": {
+      "nombre": "Chicken burrito",
+      "descripcion": "Chicken with sautéed vegetables and bacon sauce."
+    },
+    "pla-03": {
+      "nombre": "Bolognese lasagna"
+    },
+    "pla-04": {
+      "nombre": "Chicken and mushroom lasagna"
+    },
+    "pla-05": {
+      "nombre": "Tuna sandwich",
+      "descripcion": "Tuna, boiled egg, lettuce, fresh tomato and caramelized onion."
+    },
+    "pla-06": {
+      "nombre": "Cuban sandwich with ropa vieja",
+      "descripcion": "Ropa vieja (shredded beef), pork ham, mozzarella, sweet pickle, mustard and garlic sauce. Combo with fries and a soft drink."
+    },
+    "pla-07": {
+      "nombre": "Pasta your way",
+      "descripcion": "Spaghetti or penne; homemade Neapolitan, Alfredo or pesto sauce; grilled chicken or salmon. With a lettuce and cherry tomato salad. With salmon, $40.000."
+    },
+    "piz-01": {
+      "nombre": "Super pepperoni",
+      "descripcion": "Pepperoni and mozzarella."
+    },
+    "piz-02": {
+      "nombre": "Margherita Napoli",
+      "descripcion": "Herb-spiced sliced tomatoes, mozzarella and fresh basil."
+    },
+    "piz-03": {
+      "nombre": "Smoked ham and cheese",
+      "descripcion": "Smoked ham and mozzarella."
+    },
+    "piz-04": {
+      "nombre": "Chicken and fresh mushroom",
+      "descripcion": "Fresh mushrooms, marinated chicken and mozzarella."
+    },
+    "piz-05": {
+      "nombre": "Tropical Hawaiian",
+      "descripcion": "Smoked ham, caramelized pineapple and mozzarella."
+    },
+    "piz-06": {
+      "nombre": "Terrace garden",
+      "descripcion": "Fresh vegetables, onion, zucchini, squash, roasted peppers, mushrooms and mozzarella."
+    },
+    "hoj-01": {
+      "nombre": "Puff pastries and empanadas"
+    },
+    "hoj-02": {
+      "nombre": "Cheese stick"
+    },
+    "dul-01": {
+      "nombre": "Truffle"
+    },
+    "dul-02": {
+      "nombre": "Slice of cake"
+    },
+    "dul-03": {
+      "nombre": "Mini dessert"
+    },
+    "dul-04": {
+      "nombre": "Individual dessert"
+    },
+    "dul-05": {
+      "nombre": "Waffle with ice cream, Nutella and banana",
+      "descripcion": "With whipped cream."
+    },
+    "dul-06": {
+      "nombre": "Waffle with ice cream and strawberries",
+      "descripcion": "With chocolate, arequipe or red berry sauce."
+    }
+  }
+}

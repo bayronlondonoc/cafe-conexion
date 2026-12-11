@@ -1,0 +1,2471 @@
+{
+  "_como_editar": "Para cambiar un precio busca el producto y edita el numero de 'precio': se escribe sin puntos y sin signo de pesos (24900). Para agotar algo pon 'agotado': true. Para subirlo a la fila de arriba pon 'destacado': true. Para poner una foto, guarda el archivo en la carpeta assets/img/ y escribe su nombre en 'foto', por ejemplo \"foto\": \"capuchino.webp\". Si quieres que al abrir el producto se vean mas fotos, guardalas tambien y escribelas en \"fotos\": [\"capuchino-2.webp\", \"capuchino-3.webp\"]. Guarda y listo. Instrucciones completas en README.md, en esta misma carpeta.",
+  "config": {
+    "nombre": "VEREDA",
+    "tagline": "El origen se honra compartiéndolo.",
+    "whatsapp": "573186545916",
+    "instagram": "cafeconexion8",
+    "moneda": "COP",
+    "actualizado": "2026-11-25",
+    "_como_llenar_el_cafe": "Este es el café que se usa en todas las bebidas marcadas con \"especialidad\". Llena lo que sepas y deja vacío lo demás: lo que quede vacío sencillamente no se muestra. Cuando cambies de lote, cambias acá y cambia en toda la carta.",
+    "cafe": {
+      "origen": "Sevilla, Valle del Cauca",
+      "finca": "La finca de don José",
+      "variedad": "",
+      "proceso": "",
+      "altura": "1.750 m s. n. m.",
+      "tueste": "",
+      "notas": [],
+      "revisar": true,
+      "nota_revisar": "VEREDA (4-dic-2026): origen, finca y altura salen del manual de marca. Faltan variedad, proceso, tueste y notas del lote real: no se inventan."
+    }
+  },
+  "espacio": {
+    "direccion": "Cl. 49 #78a-21, sector Estadio, Medellín",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Cl.+49+%2378a-21%2C+Medell%C3%ADn",
+    "wifi": true,
+    "enchufes": true,
+    "horario": [],
+    "revisar": true,
+    "nota_revisar": "Falta el horario de atención. No estaba en el brief ni en la carta actual. Mientras esté vacío, el bloque El espacio no muestra horarios."
+  },
+  "categorias": [
+    {
+      "slug": "calientes",
+      "nombre": "Bebidas calientes",
+      "nota": "Con leche de almendras: +$3.000"
+    },
+    {
+      "slug": "infusiones-y-matcha",
+      "nombre": "Infusiones y matcha",
+      "nota": "Con leche de almendras: +$3.000"
+    },
+    {
+      "slug": "frias",
+      "nombre": "Bebidas frías",
+      "nota": "Con leche de almendras: +$3.000"
+    },
+    {
+      "slug": "smoothies",
+      "nombre": "Smoothies",
+      "nota": ""
+    },
+    {
+      "slug": "limonadas",
+      "nombre": "Limonadas",
+      "nota": ""
+    },
+    {
+      "slug": "jugos-y-gaseosas",
+      "nombre": "Jugos, agua y gaseosas",
+      "nota": ""
+    },
+    {
+      "slug": "cervezas-y-vino",
+      "nombre": "Cervezas y vino",
+      "nota": "Cualquier cerveza michelada: +$3.000"
+    },
+    {
+      "slug": "cocteles",
+      "nombre": "Cócteles",
+      "nota": ""
+    },
+    {
+      "slug": "para-compartir",
+      "nombre": "Para compartir",
+      "nota": ""
+    },
+    {
+      "slug": "brunch",
+      "nombre": "Brunch",
+      "nota": ""
+    },
+    {
+      "slug": "platos-fuertes",
+      "nombre": "Platos fuertes",
+      "nota": ""
+    },
+    {
+      "slug": "pizzas",
+      "nombre": "Pizzas",
+      "nota": "Personales, de masa madre"
+    },
+    {
+      "slug": "hojaldrados",
+      "nombre": "Hojaldrados",
+      "nota": ""
+    },
+    {
+      "slug": "gustos-dulces",
+      "nombre": "Gustos dulces",
+      "nota": ""
+    }
+  ],
+  "opciones": {
+    "sabor-frutos": {
+      "titulo": "Elige el sabor",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Frutos rojos",
+          "extra": 0
+        },
+        {
+          "nombre": "Frutos verdes",
+          "extra": 0
+        },
+        {
+          "nombre": "Frutos amarillos",
+          "extra": 0
+        },
+        {
+          "nombre": "Flor de Jamaica",
+          "extra": 0
+        }
+      ]
+    },
+    "mezcla-ancestral": {
+      "titulo": "Elige la mezcla",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Jardín Mágico",
+          "extra": 0
+        },
+        {
+          "nombre": "Alma Verde",
+          "extra": 0
+        },
+        {
+          "nombre": "Danza Frutal",
+          "extra": 0
+        },
+        {
+          "nombre": "Bosque Sagrado",
+          "extra": 0
+        }
+      ]
+    },
+    "sabor-cold-brew": {
+      "titulo": "Elige el sabor",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Naranja",
+          "extra": 0
+        },
+        {
+          "nombre": "Limón",
+          "extra": 0
+        },
+        {
+          "nombre": "Guandolo",
+          "extra": 0
+        }
+      ]
+    },
+    "sabor-malteada": {
+      "titulo": "Elige el sabor",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Oreo",
+          "extra": 0
+        },
+        {
+          "nombre": "Café",
+          "extra": 0
+        },
+        {
+          "nombre": "Cosette",
+          "extra": 0
+        },
+        {
+          "nombre": "Malta y Milo",
+          "extra": 0
+        },
+        {
+          "nombre": "Nutella",
+          "extra": 0
+        },
+        {
+          "nombre": "Frutos rojos",
+          "extra": 0
+        },
+        {
+          "nombre": "Arequipe",
+          "extra": 0
+        }
+      ]
+    },
+    "sabor-soda": {
+      "titulo": "Elige el sabor",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Frutos amarillos",
+          "extra": 0
+        },
+        {
+          "nombre": "Frutos rojos",
+          "extra": 0
+        },
+        {
+          "nombre": "Sandía y kiwi",
+          "extra": 0
+        },
+        {
+          "nombre": "Lychee",
+          "extra": 0
+        },
+        {
+          "nombre": "Mango biche",
+          "extra": 0
+        }
+      ]
+    },
+    "tipo-artesanal": {
+      "titulo": "Elige la cerveza",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Stout",
+          "extra": 0
+        },
+        {
+          "nombre": "Amber Ale",
+          "extra": 0
+        },
+        {
+          "nombre": "Blond Ale",
+          "extra": 0
+        },
+        {
+          "nombre": "Hazy IPA",
+          "extra": 0
+        },
+        {
+          "nombre": "De temporada",
+          "extra": 0
+        },
+        {
+          "nombre": "Cannabeer",
+          "extra": 0
+        }
+      ]
+    },
+    "vino-sangria": {
+      "titulo": "Elige el vino",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Vino tinto",
+          "extra": 0
+        },
+        {
+          "nombre": "Vino rosado",
+          "extra": 0
+        }
+      ]
+    },
+    "toppings-2": {
+      "titulo": "Elige 2 toppings",
+      "elige": 2,
+      "items": [
+        {
+          "nombre": "Hogao",
+          "extra": 0
+        },
+        {
+          "nombre": "Maicitos",
+          "extra": 0
+        },
+        {
+          "nombre": "Queso",
+          "extra": 0
+        },
+        {
+          "nombre": "Mozzarella",
+          "extra": 0
+        },
+        {
+          "nombre": "Jamón",
+          "extra": 0
+        },
+        {
+          "nombre": "Tocineta",
+          "extra": 0
+        },
+        {
+          "nombre": "Espinaca",
+          "extra": 0
+        },
+        {
+          "nombre": "Brócoli",
+          "extra": 0
+        }
+      ]
+    },
+    "toppings-3": {
+      "titulo": "Elige 3 toppings",
+      "elige": 3,
+      "items": [
+        {
+          "nombre": "Hogao",
+          "extra": 0
+        },
+        {
+          "nombre": "Maicitos",
+          "extra": 0
+        },
+        {
+          "nombre": "Queso",
+          "extra": 0
+        },
+        {
+          "nombre": "Mozzarella",
+          "extra": 0
+        },
+        {
+          "nombre": "Jamón",
+          "extra": 0
+        },
+        {
+          "nombre": "Tocineta",
+          "extra": 0
+        },
+        {
+          "nombre": "Espinaca",
+          "extra": 0
+        },
+        {
+          "nombre": "Brócoli",
+          "extra": 0
+        }
+      ]
+    },
+    "acompanante": {
+      "titulo": "Para acompañar",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Arepa",
+          "extra": 0
+        },
+        {
+          "nombre": "Pan de masa madre",
+          "extra": 0
+        }
+      ]
+    },
+    "huevos-americano": {
+      "titulo": "Los huevos",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "En cacerola",
+          "extra": 0
+        },
+        {
+          "nombre": "Revueltos",
+          "extra": 0
+        }
+      ]
+    },
+    "pan-cubano": {
+      "titulo": "Elige el pan",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Pan cubano",
+          "extra": 0
+        },
+        {
+          "nombre": "Pan tipo baguette",
+          "extra": 0
+        }
+      ]
+    },
+    "pasta-tipo": {
+      "titulo": "Elige la pasta",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Spaghetti",
+          "extra": 0
+        },
+        {
+          "nombre": "Penne",
+          "extra": 0
+        }
+      ]
+    },
+    "pasta-salsa": {
+      "titulo": "Elige la salsa",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Napolitana casera",
+          "extra": 0
+        },
+        {
+          "nombre": "Alfredo cremosa",
+          "extra": 0
+        },
+        {
+          "nombre": "Pesto de albahaca",
+          "extra": 0
+        }
+      ]
+    },
+    "pasta-proteina": {
+      "titulo": "Elige la proteína",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Pollo a la plancha",
+          "extra": 0
+        },
+        {
+          "nombre": "Salmón",
+          "extra": 10000
+        }
+      ]
+    },
+    "salsa-waffle": {
+      "titulo": "Elige la salsa",
+      "elige": 1,
+      "items": [
+        {
+          "nombre": "Chocolate",
+          "extra": 0
+        },
+        {
+          "nombre": "Arequipe",
+          "extra": 0
+        },
+        {
+          "nombre": "Frutos rojos",
+          "extra": 0
+        }
+      ]
+    }
+  },
+  "productos": [
+    {
+      "id": "cal-01",
+      "slug": "tinto",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Tinto",
+      "descripcion": "Café filtrado, servido negro.",
+      "precio": 3000,
+      "foto": "tinto.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-02",
+      "slug": "espresso",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Espresso",
+      "descripcion": "Un shot de café concentrado, extraído bajo presión.",
+      "precio": 6000,
+      "foto": "espresso.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-03",
+      "slug": "americano",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Americano",
+      "descripcion": "Espresso con agua caliente. Más suave y más largo.",
+      "precio": 6000,
+      "foto": "americano.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-04",
+      "slug": "periquito-cortado",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Periquito / Cortado",
+      "descripcion": "Café con un poco de leche.",
+      "precio": 6000,
+      "foto": "periquito-cortado.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-05",
+      "slug": "macchiato",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Macchiato",
+      "descripcion": "Espresso manchado con espuma de leche.",
+      "precio": 6000,
+      "foto": "macchiato.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-06",
+      "slug": "latte",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Latte",
+      "descripcion": "Espresso con leche vaporizada y una capa fina de espuma.",
+      "precio": 8500,
+      "foto": "latte.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-07",
+      "slug": "capuchino",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Capuchino",
+      "descripcion": "Espresso con leche vaporizada y espuma densa.",
+      "precio": 8500,
+      "foto": "capuchino.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": true,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-08",
+      "slug": "mocha",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Mocha",
+      "descripcion": "Espresso con chocolate y leche vaporizada.",
+      "precio": 10000,
+      "foto": "mocha.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-09",
+      "slug": "cafe-bombon",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Café bombón",
+      "descripcion": "Espresso sobre leche condensada, en dos capas.",
+      "precio": 10000,
+      "foto": "cafe-bombon.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-10",
+      "slug": "chocolate-en-agua",
+      "categoria": "calientes",
+      "especialidad": false,
+      "nombre": "Chocolate en agua",
+      "descripcion": "",
+      "precio": 8500,
+      "foto": "chocolate-en-agua.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-11",
+      "slug": "chocolate-en-leche",
+      "categoria": "calientes",
+      "especialidad": false,
+      "nombre": "Chocolate en leche",
+      "descripcion": "",
+      "precio": 10000,
+      "foto": "chocolate-en-leche.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-12",
+      "slug": "milo",
+      "categoria": "calientes",
+      "especialidad": false,
+      "nombre": "Milo",
+      "descripcion": "Milo en leche caliente.",
+      "precio": 10000,
+      "foto": "milo.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-13",
+      "slug": "chocolate-conexion",
+      "categoria": "calientes",
+      "especialidad": false,
+      "nombre": "Chocolate Conexión",
+      "descripcion": "",
+      "precio": 14000,
+      "foto": "chocolate-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": true,
+      "nota_revisar": "Sin descripción: ¿qué lleva?"
+    },
+    {
+      "id": "cal-14",
+      "slug": "capuchino-conexion",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Capuchino Conexión",
+      "descripcion": "",
+      "precio": 14000,
+      "foto": "capuchino-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": true,
+      "nota_revisar": "Sin descripción: ¿qué lleva?"
+    },
+    {
+      "id": "cal-15",
+      "slug": "capuchino-con-licor",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Capuchino con licor",
+      "descripcion": "Capuchino con un toque de licor.",
+      "precio": 11500,
+      "foto": "capuchino-con-licor.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-16",
+      "slug": "carajillo",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Carajillo",
+      "descripcion": "Espresso con licor.",
+      "precio": 8500,
+      "foto": "carajillo.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cal-17",
+      "slug": "cafe-irlandes",
+      "categoria": "calientes",
+      "especialidad": true,
+      "nombre": "Café irlandés",
+      "descripcion": "Café con whisky, azúcar y crema.",
+      "precio": 12500,
+      "foto": "cafe-irlandes.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-01",
+      "slug": "frutos-deshidratados",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Frutos deshidratados",
+      "descripcion": "Infusión de frutos deshidratados.",
+      "precio": 8000,
+      "foto": "frutos-deshidratados.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [
+        "sabor-frutos"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-02",
+      "slug": "infusiones-ancestrales",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Infusiones ancestrales",
+      "descripcion": "Jardín Mágico: fresa, mora, mortiño, pétalos de rosa y menta. Alma Verde: guayaba, manzana verde, pera y cardamomo. Danza Frutal: tomate de árbol, piña, mango, uchuva, papaya, limoncillo y flor de Jamaica. Bosque Sagrado: mora, fresa, cáscara de uva, arándanos, hierbabuena, flor de Jamaica y cidrón.",
+      "precio": 8000,
+      "foto": "infusiones-ancestrales.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [
+        "mezcla-ancestral"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-03",
+      "slug": "leche-dorada-en-leche",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Leche dorada en leche",
+      "descripcion": "Cúrcuma y especias en leche caliente.",
+      "precio": 14000,
+      "foto": "leche-dorada-en-leche.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-04",
+      "slug": "leche-dorada-en-agua",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Leche dorada en agua",
+      "descripcion": "Cúrcuma y especias en agua caliente.",
+      "precio": 13000,
+      "foto": "leche-dorada-en-agua.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-05",
+      "slug": "leche-dorada-en-naranja",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Leche dorada en naranja",
+      "descripcion": "Cúrcuma y especias en jugo de naranja.",
+      "precio": 14000,
+      "foto": "leche-dorada-en-naranja.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-06",
+      "slug": "latte-matcha",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Latte matcha",
+      "descripcion": "Matcha con leche vaporizada.",
+      "precio": 16000,
+      "foto": "latte-matcha.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": true,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-07",
+      "slug": "te-matcha",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Té matcha",
+      "descripcion": "Matcha batido en agua.",
+      "precio": 13000,
+      "foto": "te-matcha.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-08",
+      "slug": "frappe-matcha-conexion",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Frappé matcha Conexión",
+      "descripcion": "Matcha batido con hielo.",
+      "precio": 20000,
+      "foto": "frappe-matcha-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-09",
+      "slug": "matcha-con-mermelada-de-frutos-rojos",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Matcha con mermelada de frutos rojos",
+      "descripcion": "",
+      "precio": 22000,
+      "foto": "matcha-con-mermelada-de-frutos-rojos.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "inf-10",
+      "slug": "canela-clavos-y-anis",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Canela, clavos y anís",
+      "descripcion": "",
+      "precio": 8000,
+      "foto": "canela-clavos-y-anis.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": true,
+      "nota_revisar": "La carta de la dueña dice «Especial para regular el azúcar, calmar cólicos y desinflamar». No se publica: es una promesa de salud."
+    },
+    {
+      "id": "inf-11",
+      "slug": "curcuma-y-jengibre",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Cúrcuma y jengibre",
+      "descripcion": "Con pimienta, ajo, limón, miel y panela.",
+      "precio": 10000,
+      "foto": "curcuma-y-jengibre.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": true,
+      "nota_revisar": "La carta de la dueña dice «Especial para las gripas». No se publica: es una promesa de salud. El nombre completo era «Cúrcuma, jengibre, pimienta, ajo, limón, miel y panela»."
+    },
+    {
+      "id": "inf-12",
+      "slug": "manzanilla-calendula-y-miel",
+      "categoria": "infusiones-y-matcha",
+      "especialidad": false,
+      "nombre": "Manzanilla, caléndula y miel",
+      "descripcion": "",
+      "precio": 8000,
+      "foto": "manzanilla-calendula-y-miel.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": true,
+      "nota_revisar": "La carta de la dueña dice «Especial para desinflamar, ayuda a calmar la gastritis». No se publica: es una promesa de salud."
+    },
+    {
+      "id": "fri-01",
+      "slug": "americano-frio",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Americano frío",
+      "descripcion": "Espresso con agua fría y hielo.",
+      "precio": 7000,
+      "foto": "americano-frio.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-02",
+      "slug": "latte-frio",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Latte frío",
+      "descripcion": "Espresso con leche fría y hielo.",
+      "precio": 10000,
+      "foto": "latte-frio.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-03",
+      "slug": "capuchino-frio",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Capuchino frío",
+      "descripcion": "Espresso, leche fría y espuma, sobre hielo.",
+      "precio": 10000,
+      "foto": "capuchino-frio.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-04",
+      "slug": "cold-brew-tradicional",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Cold brew tradicional",
+      "descripcion": "Café de molienda gruesa infusionado en frío durante 24 horas.",
+      "precio": 11000,
+      "foto": "cold-brew-tradicional.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": true,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-05",
+      "slug": "cold-brew-con-sabor",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Cold brew con sabor",
+      "descripcion": "Con naranja, limón o guandolo.",
+      "precio": 13500,
+      "foto": "cold-brew-con-sabor.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [
+        "sabor-cold-brew"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-06",
+      "slug": "affogato-tradicional",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Affogato tradicional",
+      "descripcion": "Helado de vainilla y espresso.",
+      "precio": 12000,
+      "foto": "affogato-tradicional.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-07",
+      "slug": "affogato-conexion",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Affogato Conexión",
+      "descripcion": "Helado de vainilla, Nutella y maní.",
+      "precio": 15000,
+      "foto": "affogato-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-08",
+      "slug": "frappe-de-cafe",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Frappé de café",
+      "descripcion": "Café batido con hielo.",
+      "precio": 14000,
+      "foto": "frappe-de-cafe.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-09",
+      "slug": "frappe-de-mocha",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Frappé de mocha",
+      "descripcion": "Café y chocolate batidos con hielo.",
+      "precio": 16000,
+      "foto": "frappe-de-mocha.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-10",
+      "slug": "frappe-con-licor",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Frappé con licor",
+      "descripcion": "Café batido con hielo y licor.",
+      "precio": 17000,
+      "foto": "frappe-con-licor.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-11",
+      "slug": "frappe-conexion",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Frappé Conexión",
+      "descripcion": "Frappé de café con mermelada artesanal de frutos rojos.",
+      "precio": 16000,
+      "foto": "frappe-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-12",
+      "slug": "milk-caramel-latte",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Milk caramel latte",
+      "descripcion": "Espresso, leche y caramelo, sobre hielo.",
+      "precio": 14000,
+      "foto": "milk-caramel-latte.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-13",
+      "slug": "mocha-frio",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Mocha frío",
+      "descripcion": "Espresso, chocolate y leche sobre hielo.",
+      "precio": 13000,
+      "foto": "mocha-frio.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-14",
+      "slug": "malteada",
+      "categoria": "frias",
+      "especialidad": false,
+      "nombre": "Malteada",
+      "descripcion": "Helado y leche, batidos.",
+      "precio": 17000,
+      "foto": "malteada.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "sabor-malteada"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-15",
+      "slug": "limonada-de-cafe",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Limonada de café",
+      "descripcion": "Espresso con jugo de limón y panela, servido frío.",
+      "precio": 12500,
+      "foto": "limonada-de-cafe.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-16",
+      "slug": "orange-coffee",
+      "categoria": "frias",
+      "especialidad": true,
+      "nombre": "Orange coffee",
+      "descripcion": "Espresso con jugo de naranja, sobre hielo.",
+      "precio": 13000,
+      "foto": "orange-coffee.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "fri-17",
+      "slug": "soda-saborizada",
+      "categoria": "frias",
+      "especialidad": false,
+      "nombre": "Soda saborizada",
+      "descripcion": "Soda con sabor a fruta.",
+      "precio": 14000,
+      "foto": "soda-saborizada.jpg",
+      "fotos": [
+        "soda-saborizada-2.jpg"
+      ],
+      "badges": [],
+      "modificadores": [
+        "sabor-soda"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "smo-01",
+      "slug": "fresa-y-banano",
+      "categoria": "smoothies",
+      "especialidad": false,
+      "nombre": "Fresa y banano",
+      "descripcion": "",
+      "precio": 15000,
+      "foto": "fresa-y-banano.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "smo-02",
+      "slug": "maracumango",
+      "categoria": "smoothies",
+      "especialidad": false,
+      "nombre": "Maracumango",
+      "descripcion": "Maracuyá y mango.",
+      "precio": 15000,
+      "foto": "maracumango.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "smo-03",
+      "slug": "smoothie-pina-colada",
+      "categoria": "smoothies",
+      "especialidad": false,
+      "nombre": "Piña colada",
+      "descripcion": "",
+      "precio": 15000,
+      "foto": "smoothie-pina-colada.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "smo-04",
+      "slug": "smoothie-de-aguacate",
+      "categoria": "smoothies",
+      "especialidad": false,
+      "nombre": "Aguacate",
+      "descripcion": "",
+      "precio": 20000,
+      "foto": "smoothie-de-aguacate.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "lim-01",
+      "slug": "limonada-natural",
+      "categoria": "limonadas",
+      "especialidad": false,
+      "nombre": "Limonada natural",
+      "descripcion": "Limón, agua y azúcar.",
+      "precio": 10000,
+      "foto": "limonada-natural.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "lim-02",
+      "slug": "limonada-de-coco",
+      "categoria": "limonadas",
+      "especialidad": false,
+      "nombre": "Limonada de coco",
+      "descripcion": "Limón, leche de coco y hielo.",
+      "precio": 14000,
+      "foto": "limonada-de-coco.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "lim-03",
+      "slug": "limonada-de-cereza",
+      "categoria": "limonadas",
+      "especialidad": false,
+      "nombre": "Limonada de cereza",
+      "descripcion": "",
+      "precio": 12000,
+      "foto": "limonada-de-cereza.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "lim-04",
+      "slug": "limonada-de-hierbabuena",
+      "categoria": "limonadas",
+      "especialidad": false,
+      "nombre": "Limonada de hierbabuena",
+      "descripcion": "",
+      "precio": 12000,
+      "foto": "limonada-de-hierbabuena.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "lim-05",
+      "slug": "limonada-de-lychee",
+      "categoria": "limonadas",
+      "especialidad": false,
+      "nombre": "Limonada de lychee",
+      "descripcion": "",
+      "precio": 12000,
+      "foto": "limonada-de-lychee.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "jug-01",
+      "slug": "jugo-natural-en-agua",
+      "categoria": "jugos-y-gaseosas",
+      "especialidad": false,
+      "nombre": "Jugo natural en agua",
+      "descripcion": "",
+      "precio": 9000,
+      "foto": "jugo-natural-en-agua.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "jug-02",
+      "slug": "jugo-natural-en-leche",
+      "categoria": "jugos-y-gaseosas",
+      "especialidad": false,
+      "nombre": "Jugo natural en leche",
+      "descripcion": "",
+      "precio": 10000,
+      "foto": "jugo-natural-en-leche.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "jug-06",
+      "slug": "lulada",
+      "categoria": "jugos-y-gaseosas",
+      "especialidad": false,
+      "nombre": "Lulada",
+      "descripcion": "Lulo picado, limón, azúcar y hielo.",
+      "precio": 15000,
+      "foto": "lulada.jpg",
+      "fotos": [],
+      "badges": [
+        "vegano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "jug-03",
+      "slug": "botella-de-agua",
+      "categoria": "jugos-y-gaseosas",
+      "especialidad": false,
+      "nombre": "Botella de agua",
+      "descripcion": "Con gas o natural.",
+      "precio": 4000,
+      "foto": "botella-de-agua.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "jug-04",
+      "slug": "bretana",
+      "categoria": "jugos-y-gaseosas",
+      "especialidad": false,
+      "nombre": "Bretaña",
+      "descripcion": "Agua con gas.",
+      "precio": 5000,
+      "foto": "bretana.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "jug-05",
+      "slug": "gaseosa",
+      "categoria": "jugos-y-gaseosas",
+      "especialidad": false,
+      "nombre": "Gaseosa",
+      "descripcion": "Botella de 350 ml.",
+      "precio": 5000,
+      "foto": "gaseosa.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cer-01",
+      "slug": "cerveza-nacional-tradicional",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Cerveza nacional tradicional",
+      "descripcion": "",
+      "precio": 5000,
+      "foto": "cerveza-nacional-tradicional.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cer-02",
+      "slug": "cerveza-nacional-premium",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Cerveza nacional premium",
+      "descripcion": "",
+      "precio": 7500,
+      "foto": "cerveza-nacional-premium.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cer-03",
+      "slug": "cerveza-importada",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Cerveza importada",
+      "descripcion": "",
+      "precio": 9000,
+      "foto": "cerveza-importada.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cer-04",
+      "slug": "cerveza-artesanal",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Cerveza artesanal",
+      "descripcion": "Stout, Amber Ale, Blond Ale, Hazy IPA, de temporada o Cannabeer.",
+      "precio": 22000,
+      "foto": "cerveza-artesanal.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "tipo-artesanal"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": true,
+      "nota_revisar": "$22.000 por una cerveza artesanal es alto: confirmar si es botella grande o si el precio es otro."
+    },
+    {
+      "id": "cer-05",
+      "slug": "sangria-personal",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Sangría personal",
+      "descripcion": "De vino tinto o rosado.",
+      "precio": 19000,
+      "foto": "sangria-personal.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "vino-sangria"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cer-06",
+      "slug": "jarra-de-sangria",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Jarra de sangría",
+      "descripcion": "Para cuatro personas. De vino tinto o rosado.",
+      "precio": 100000,
+      "foto": "jarra-de-sangria.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "vino-sangria"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cer-07",
+      "slug": "copa-de-vino-frio",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Copa de vino frío",
+      "descripcion": "",
+      "precio": 18000,
+      "foto": "copa-de-vino-frio.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cer-08",
+      "slug": "copa-de-vino-caliente",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Copa de vino caliente",
+      "descripcion": "",
+      "precio": 20000,
+      "foto": "copa-de-vino-caliente.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "cer-09",
+      "slug": "vino-de-verano",
+      "categoria": "cervezas-y-vino",
+      "especialidad": false,
+      "nombre": "Vino de verano",
+      "descripcion": "Vino tinto con gaseosa de limón y hielo.",
+      "precio": 19000,
+      "foto": "vino-de-verano.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "coc-01",
+      "slug": "bacardi-cocktail",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Bacardí cocktail",
+      "descripcion": "Ron blanco, jugo de limón, granadina y hielo.",
+      "precio": 25000,
+      "foto": "bacardi-cocktail.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "coc-02",
+      "slug": "espresso-martini",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Espresso martini",
+      "descripcion": "Vodka, licor de café, café y hielo.",
+      "precio": 25000,
+      "foto": "espresso-martini.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": true,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "coc-03",
+      "slug": "margarita-conexion",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Margarita Conexión",
+      "descripcion": "Smirnoff de tamarindo, triple sec, jugo de limón, tamarindo, sal y hielo.",
+      "precio": 28000,
+      "foto": "margarita-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "coc-04",
+      "slug": "margarita",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Margarita",
+      "descripcion": "Tequila, triple sec, jugo de limón, sal y hielo.",
+      "precio": 25000,
+      "foto": "margarita.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "coc-05",
+      "slug": "baileys-pasion",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Baileys pasión",
+      "descripcion": "Baileys, ron de coco, amaretto y hielo.",
+      "precio": 25000,
+      "foto": "baileys-pasion.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "coc-06",
+      "slug": "mojito",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Mojito",
+      "descripcion": "Ron blanco, hierbabuena, jugo de limón, azúcar y soda.",
+      "precio": 25000,
+      "foto": "mojito.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "coc-07",
+      "slug": "pina-colada",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Piña colada",
+      "descripcion": "Piña, coco, limón, lecherita y crema de leche.",
+      "precio": 28000,
+      "foto": "pina-colada.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": true,
+      "nota_revisar": "La descripción de la dueña no menciona ron. ¿Lleva licor?"
+    },
+    {
+      "id": "coc-08",
+      "slug": "mimosa-clasica",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Mimosa clásica",
+      "descripcion": "Espumante con jugo de naranja.",
+      "precio": 20000,
+      "foto": "mimosa-clasica.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "coc-09",
+      "slug": "mimosa-clasica-sin-licor",
+      "categoria": "cocteles",
+      "especialidad": false,
+      "nombre": "Mimosa clásica sin licor",
+      "descripcion": "",
+      "precio": 14000,
+      "foto": "mimosa-clasica.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "com-01",
+      "slug": "patacones",
+      "categoria": "para-compartir",
+      "especialidad": false,
+      "nombre": "Patacones",
+      "descripcion": "Cinco patacones con carne desmechada, guacamole y hogao.",
+      "precio": 22000,
+      "foto": "patacones.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "com-02",
+      "slug": "nachos",
+      "categoria": "para-compartir",
+      "especialidad": false,
+      "nombre": "Nachos",
+      "descripcion": "Guacamole, sour cream, pico de gallo y carne desmechada.",
+      "precio": 25000,
+      "foto": "nachos.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "com-03",
+      "slug": "papas",
+      "categoria": "para-compartir",
+      "especialidad": false,
+      "nombre": "Papas",
+      "descripcion": "Con carne desmechada, guacamole y pico de gallo.",
+      "precio": 30000,
+      "foto": "papas.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "com-04",
+      "slug": "compartir-paisa",
+      "categoria": "para-compartir",
+      "especialidad": false,
+      "nombre": "Compartir paisa",
+      "descripcion": "Chorizo, chicharrón, empanaditas y patacones.",
+      "precio": 40000,
+      "foto": "compartir-paisa.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "com-05",
+      "slug": "pan-de-origen",
+      "categoria": "para-compartir",
+      "especialidad": false,
+      "nombre": "Pan de origen",
+      "descripcion": "Seis porciones de pan de masa madre con queso crema, tomate asado y reducción de balsámico.",
+      "precio": 16000,
+      "foto": "pan-de-origen.jpg",
+      "fotos": [],
+      "badges": [
+        "vegetariano"
+      ],
+      "modificadores": [],
+      "destacado": true,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "com-06",
+      "slug": "bunuelos",
+      "categoria": "para-compartir",
+      "especialidad": false,
+      "nombre": "Buñuelos",
+      "descripcion": "De papa criolla y pollo desmenuzado, con BBQ y salsa de ajo artesanal.",
+      "precio": 20000,
+      "foto": "bunuelos.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "com-07",
+      "slug": "ceviche-de-chicharron",
+      "categoria": "para-compartir",
+      "especialidad": false,
+      "nombre": "Ceviche de chicharrón",
+      "descripcion": "Chicharrón de 150 g, cebolla, plátano frito, pimentón y cilantro.",
+      "precio": 25000,
+      "foto": "ceviche-de-chicharron.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "bru-01",
+      "slug": "huevos-al-gusto",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Huevos al gusto",
+      "nombre_casa": "Bendición Ancestral",
+      "descripcion": "Huevos con dos toppings, arepa o pan de masa madre, y fruta del día.",
+      "precio": 16000,
+      "foto": "huevos-al-gusto.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [
+        "toppings-2",
+        "acompanante"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "bru-02",
+      "slug": "desayuno-americano",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Desayuno americano",
+      "descripcion": "Dos pancakes, tocineta, huevos en cacerola o revueltos y sirope de maple.",
+      "precio": 20000,
+      "foto": "desayuno-americano.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "huevos-americano"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": true,
+      "nota_revisar": "La foto que mandó Bayron (Drive, «Desayuno Americano») muestra waffle, huevos fritos, tocineta, aguacate, tomate y queso; la descripción dice pancakes y huevos en cacerola o revueltos. ¿Cuál está al día?"
+    },
+    {
+      "id": "bru-03",
+      "slug": "tostada-de-aguacate",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Tostada de aguacate",
+      "descripcion": "Pan de masa madre, puré de aguacate, huevos, tocineta y cebolla puerro.",
+      "precio": 18000,
+      "foto": "tostada-de-aguacate.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": true,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "bru-04",
+      "slug": "bowl-saludable",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Bowl saludable",
+      "descripcion": "Yogur griego, granola, arándanos y fresa, con miel natural.",
+      "precio": 18000,
+      "foto": "bowl-saludable.jpg",
+      "fotos": [],
+      "badges": [
+        "vegetariano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "bru-05",
+      "slug": "omelet",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Omelet",
+      "descripcion": "Con tres toppings, aguacate y pan de masa madre o arepa.",
+      "precio": 20000,
+      "foto": "omelet.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "toppings-3",
+        "acompanante"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "bru-06",
+      "slug": "tostadas-francesas-conexion",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Tostadas francesas Conexión",
+      "descripcion": "Pan de masa madre remojado en mezcla de tiramisú: chocolate, café de especialidad y crema de leche.",
+      "precio": 20000,
+      "foto": "tostadas-francesas-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "vegetariano",
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "bru-07",
+      "slug": "tostada-conexion",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Tostada Conexión",
+      "descripcion": "Base de tomates asados, queso búfala, huevos pochados, pesto y tocineta.",
+      "precio": 23000,
+      "foto": "tostada-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "bru-08",
+      "slug": "cacerola-napolitana",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Cacerola napolitana",
+      "descripcion": "Salsa napolitana, huevos en cacerola, pan de masa madre y parmesano.",
+      "precio": 25000,
+      "foto": "cacerola-napolitana.jpg",
+      "fotos": [],
+      "badges": [
+        "vegetariano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "bru-09",
+      "slug": "waffle-de-pan-de-yuca",
+      "categoria": "brunch",
+      "especialidad": false,
+      "nombre": "Waffle de pan de yuca",
+      "descripcion": "Con aguacate y huevos.",
+      "precio": 26000,
+      "foto": "waffle-de-pan-de-yuca.jpg",
+      "fotos": [],
+      "badges": [
+        "vegetariano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-08",
+      "slug": "hamburguesa-conexion",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Hamburguesa Conexión",
+      "descripcion": "Carne de 150 g, cheddar, tocineta, cebolla caramelizada, lechuga cogollo y salsa de la casa en pan brioche. Con papas. En combo con gaseosa: +$3.000.",
+      "precio": 30000,
+      "foto": "hamburguesa-conexion.jpg",
+      "fotos": [],
+      "badges": [
+        "de-la-casa"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-09",
+      "slug": "hamburguesa-tropical",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Hamburguesa tropical",
+      "descripcion": "Carne artesanal, tocineta, puerro caramelizado, queso para asar y piña asada con tajín en pan brioche. Con papas. En combo con gaseosa: +$3.000.",
+      "precio": 35000,
+      "foto": "hamburguesa-tropical.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-01",
+      "slug": "hamburguesa-de-costilla-de-cerdo",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Hamburguesa de costilla de cerdo",
+      "descripcion": "Costilla de cerdo de 150 g cocinada 8 horas en reducción de BBQ dulce, con lechuga, tomate, cebolla caramelizada y salsa de la casa. Con papas. En combo con gaseosa: +$3.000.",
+      "precio": 39000,
+      "foto": "hamburguesa-de-costilla-de-cerdo.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-02",
+      "slug": "burro-de-pollo",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Burro de pollo",
+      "descripcion": "Pollo con vegetales salteados y salsa de tocineta.",
+      "precio": 28000,
+      "foto": "burro-de-pollo.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-03",
+      "slug": "lasana-bolonesa",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Lasaña boloñesa",
+      "descripcion": "",
+      "precio": 30000,
+      "foto": "lasana-bolonesa.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-04",
+      "slug": "lasana-de-pollo-con-champinones",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Lasaña de pollo con champiñones",
+      "descripcion": "",
+      "precio": 30000,
+      "foto": "lasana-de-pollo-con-champinones.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-05",
+      "slug": "sanduche-de-atun",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Sánduche de atún",
+      "descripcion": "Atún, huevo cocido, lechuga, tomate fresco y cebolla caramelizada.",
+      "precio": 28000,
+      "foto": "sanduche-de-atun.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-06",
+      "slug": "sanduche-cubano-de-ropa-vieja",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Sánduche cubano de ropa vieja",
+      "descripcion": "Ropa vieja, jamón de cerdo, mozzarella, pepino dulce, mostaza y salsa de ajo. En combo con papas y gaseosa.",
+      "precio": 38000,
+      "foto": "sanduche-cubano-de-ropa-vieja.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "pan-cubano"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-07",
+      "slug": "pasta-a-tu-gusto",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Pasta a tu gusto",
+      "nombre_casa": "Arma tu plato",
+      "descripcion": "Spaghetti o penne; salsa napolitana casera, Alfredo o pesto; pollo a la plancha o salmón. Con ensalada de lechuga y tomate cherry. Con salmón, $40.000.",
+      "precio": 30000,
+      "foto": "pasta-a-tu-gusto.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "pasta-tipo",
+        "pasta-salsa",
+        "pasta-proteina"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "pla-10",
+      "slug": "ensalada-cesar",
+      "categoria": "platos-fuertes",
+      "especialidad": false,
+      "nombre": "Ensalada César",
+      "descripcion": "Lechugas, pechuga de pollo, parmesano, aderezo César, tomate cherry y crotones a las finas hierbas.",
+      "precio": 26000,
+      "foto": "ensalada-cesar.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "piz-01",
+      "slug": "super-pepperoni",
+      "categoria": "pizzas",
+      "especialidad": false,
+      "nombre": "Súper pepperoni",
+      "descripcion": "Pepperoni y queso mozzarella.",
+      "precio": 30000,
+      "foto": "super-pepperoni.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "piz-02",
+      "slug": "margarita-napoles",
+      "categoria": "pizzas",
+      "especialidad": false,
+      "nombre": "Margarita Nápoles",
+      "descripcion": "Tomates especiados con finas hierbas, mozzarella y albahaca fresca.",
+      "precio": 30000,
+      "foto": "margarita-napoles.jpg",
+      "fotos": [],
+      "badges": [
+        "vegetariano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "piz-03",
+      "slug": "jamon-ahumado-y-queso",
+      "categoria": "pizzas",
+      "especialidad": false,
+      "nombre": "Jamón ahumado y queso",
+      "descripcion": "Jamón ahumado y queso mozzarella.",
+      "precio": 30000,
+      "foto": "jamon-ahumado-y-queso.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "piz-04",
+      "slug": "pollo-y-champinon-fresco",
+      "categoria": "pizzas",
+      "especialidad": false,
+      "nombre": "Pollo y champiñón fresco",
+      "descripcion": "Champiñones frescos, pollo marinado y queso mozzarella.",
+      "precio": 30000,
+      "foto": "pollo-y-champinon-fresco.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "piz-05",
+      "slug": "tropical-hawaiana",
+      "categoria": "pizzas",
+      "especialidad": false,
+      "nombre": "Tropical hawaiana",
+      "descripcion": "Jamón ahumado, piña caramelizada y queso mozzarella.",
+      "precio": 30000,
+      "foto": "tropical-hawaiana.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "piz-06",
+      "slug": "huerta-en-la-terraza",
+      "categoria": "pizzas",
+      "especialidad": false,
+      "nombre": "Huerta en la terraza",
+      "descripcion": "Vegetales frescos, cebolla, zucchini, calabacín, pimentones escalivados, champiñones y mozzarella.",
+      "precio": 30000,
+      "foto": "huerta-en-la-terraza.jpg",
+      "fotos": [],
+      "badges": [
+        "vegetariano"
+      ],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "hoj-01",
+      "slug": "pasteles-y-empanadas",
+      "categoria": "hojaldrados",
+      "especialidad": false,
+      "nombre": "Pasteles y empanadas",
+      "descripcion": "",
+      "precio": 8500,
+      "foto": "pasteles-y-empanadas.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "hoj-02",
+      "slug": "palito-de-queso",
+      "categoria": "hojaldrados",
+      "especialidad": false,
+      "nombre": "Palito de queso",
+      "descripcion": "",
+      "precio": 6500,
+      "foto": "palito-de-queso.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "dul-01",
+      "slug": "trufa",
+      "categoria": "gustos-dulces",
+      "especialidad": false,
+      "nombre": "Trufa",
+      "descripcion": "",
+      "precio": 5000,
+      "foto": "trufa.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "dul-02",
+      "slug": "porcion-de-torta",
+      "categoria": "gustos-dulces",
+      "especialidad": false,
+      "nombre": "Porción de torta",
+      "descripcion": "",
+      "precio": 14000,
+      "foto": "porcion-de-torta.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "dul-03",
+      "slug": "postre-mini",
+      "categoria": "gustos-dulces",
+      "especialidad": false,
+      "nombre": "Postre mini",
+      "descripcion": "",
+      "precio": 5000,
+      "foto": "postre-mini.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "dul-04",
+      "slug": "postre-personal",
+      "categoria": "gustos-dulces",
+      "especialidad": false,
+      "nombre": "Postre personal",
+      "descripcion": "",
+      "precio": 12000,
+      "foto": "postre-personal.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "dul-05",
+      "slug": "waffle-con-helado-nutella-y-banano",
+      "categoria": "gustos-dulces",
+      "especialidad": false,
+      "nombre": "Waffle con helado, Nutella y banano",
+      "descripcion": "Con crema chantilly.",
+      "precio": 22000,
+      "foto": "waffle-con-helado-nutella-y-banano.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [],
+      "destacado": true,
+      "agotado": false,
+      "revisar": false
+    },
+    {
+      "id": "dul-06",
+      "slug": "waffle-con-helado-y-fresas",
+      "categoria": "gustos-dulces",
+      "especialidad": false,
+      "nombre": "Waffle con helado y fresas",
+      "descripcion": "Con salsa de chocolate, arequipe o frutos rojos.",
+      "precio": 18000,
+      "foto": "waffle-con-helado-y-fresas.jpg",
+      "fotos": [],
+      "badges": [],
+      "modificadores": [
+        "salsa-waffle"
+      ],
+      "destacado": false,
+      "agotado": false,
+      "revisar": false
+    }
+  ]
+}
